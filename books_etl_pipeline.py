@@ -49,11 +49,74 @@ from etl_modules.quality_checks import (
 
 BASE_DIR = Path("/opt/airflow/DEPI_PROJECT")
 
-SOURCE_FILE = BASE_DIR / "data" / "raw" / "books_data_with_sales.csv"
+SCRAPED_FILE = BASE_DIR / "data" / "raw" / "books_data_new.csv"
+
+# Scraped books + simulated sales columns (the original
+# books_data_with_sales.csv is left untouched).
+SOURCE_FILE = BASE_DIR / "data" / "raw" / "books_scraped_with_sales.csv"
+
+# Simulated-sales settings (the website has no sales data)
+SALES_SEED = 42
+# Ranges calibrated on the original books_data_with_sales.csv
+SALES_START_DATE = "2025-01-01"
+SALES_END_DATE = "2026-11-30"
+SALES_MAX_QUANTITY = 20
+UNIT_COST_RATIO = (0.55, 0.78)   # unit cost as a share of book price
 
 STAGING_DIR = BASE_DIR / "data" / "validated"
 
 OUTPUT_DIR = BASE_DIR / "data" / "processed"
+
+
+# =====================================================
+# Task 0: Generate Sales (simulated, reproducible)
+# =====================================================
+
+def generate_sales_task():
+    """Add simulated sales columns to the scraped books.
+
+    books.toscrape.com has no sales data, so one sale per scraped book is
+    simulated with a fixed seed (same input -> same output on every run).
+    """
+    import numpy as np
+
+    books = pd.read_csv(
+        SCRAPED_FILE,
+        encoding="utf-8-sig",
+        dtype="string"
+    )
+
+    rng = np.random.default_rng(SALES_SEED)
+    n = len(books)
+
+    price = pd.to_numeric(
+        books["book_price"].str.replace("£", "", regex=False)
+                           .str.replace(",", "", regex=False),
+        errors="coerce"
+    )
+
+    all_days = pd.date_range(SALES_START_DATE, SALES_END_DATE, freq="D")
+    sales_date = all_days[rng.integers(0, len(all_days), size=n)]
+    quantity = rng.integers(1, SALES_MAX_QUANTITY + 1, size=n)
+    unit_cost = (price * rng.uniform(*UNIT_COST_RATIO, size=n)).round(2)
+
+    total_sales = (price * quantity).round(2)
+    total_cost = (unit_cost * quantity).round(2)
+    profit = (total_sales - total_cost).round(2)
+    margin = (profit / total_sales.where(total_sales.ne(0)) * 100).round(2)
+
+    books["sales_date"] = sales_date.strftime("%Y-%m-%d")
+    books["quantity_sold"] = quantity
+    books["unit_cost"] = unit_cost
+    books["total_sales"] = total_sales
+    books["total_cost"] = total_cost
+    books["profit"] = profit
+    books["profit_margin_pct"] = margin
+
+    SOURCE_FILE.parent.mkdir(parents=True, exist_ok=True)
+    books.to_csv(SOURCE_FILE, index=False, encoding="utf-8-sig")
+
+    print(f"Generate sales completed: {len(books)} rows -> {SOURCE_FILE}")
 
 
 # =====================================================
@@ -278,6 +341,11 @@ with DAG(
         execution_timeout=timedelta(minutes=30),
     )
 
+    generate_sales = PythonOperator(
+        task_id="generate_sales",
+        python_callable=generate_sales_task
+    )
+
     ingestion = PythonOperator(
         task_id="ingestion",
         python_callable=ingestion_task
@@ -317,7 +385,7 @@ with DAG(
     bash_command="python /opt/airflow/DEPI_PROJECT/loading/load_fact_sales.py"
     )
 
-    scraping >> ingestion >> cleaning >> transformation >> export
+    scraping >> generate_sales >> ingestion >> cleaning >> transformation >> export
 
     export >> [load_dim_books, load_dim_dates]
 
