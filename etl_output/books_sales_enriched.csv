@@ -1,0 +1,501 @@
+﻿sale_id,book_id,date_id,book_price,quantity_sold,unit_cost,total_sales,total_cost,profit,profit_margin_pct,currency_code,book_name,book_type,availability,rating,sales_date,year,month,quarter,month_name,day_of_week,year_month
+1,B0019,20250302,51.77,3,37.25,155.31,111.75,43.56,28.05,GBP,A Light in the Attic,Poetry,In stock,3,2025-03-02,2025,3,1,March,Sunday,2025-03
+2,B0455,20260613,53.74,14,40.51,752.36,567.14,185.22,24.62,GBP,Tipping the Velvet,Historical Fiction,In stock,1,2026-06-13,2026,6,2,June,Saturday,2026-06
+3,B0316,20260324,50.1,20,38.17,1002.0,763.4,238.6,23.81,GBP,Soumission,Fiction,In stock,1,2026-03-24,2026,3,1,March,Tuesday,2026-03
+4,B0299,20251027,47.82,18,31.84,860.76,573.12,287.64,33.42,GBP,Sharp Objects,Mystery,In stock,4,2025-10-27,2025,10,4,October,Monday,2025-10
+5,B0288,20251023,54.23,6,36.32,325.38,217.92,107.46,33.03,GBP,Sapiens: A Brief History of Humankind,History,In stock,5,2025-10-23,2025,10,4,October,Thursday,2025-10
+6,B0418,20260810,22.65,10,16.62,226.5,166.2,60.3,26.62,GBP,The Requiem Red,Young Adult,In stock,1,2026-08-10,2026,8,3,August,Monday,2026-08
+7,B0357,20250228,33.34,11,20.75,366.74,228.25,138.49,37.76,GBP,The Dirty Little Secrets of Getting Your Dream Job,Business,In stock,4,2025-02-28,2025,2,1,February,Friday,2025-02
+8,B0351,20260422,17.93,5,13.31,89.65,66.55,23.1,25.77,GBP,"The Coming Woman: A Novel Based on the Life of the Infamous Feminist, Victoria Woodhull",Default,In stock,3,2026-04-22,2026,4,2,April,Wednesday,2026-04
+9,B0347,20250518,22.6,6,15.0,135.6,90.0,45.6,33.63,GBP,The Boys in the Boat: Nine Americans and Their Epic Quest for Gold at the 1936 Berlin Olympics,Default,In stock,4,2025-05-18,2025,5,2,May,Sunday,2025-05
+10,B0345,20250306,52.15,5,30.07,260.75,150.35,110.4,42.34,GBP,The Black Maria,Poetry,In stock,1,2025-03-06,2025,3,1,March,Thursday,2025-03
+11,B0320,20251226,13.99,20,7.93,279.8,158.6,121.2,43.32,GBP,"Starving Hearts (Triangular Trade Trilogy, #1)",Default,In stock,2,2025-12-26,2025,12,4,December,Friday,2025-12
+12,B0298,20261029,20.66,15,15.36,309.9,230.4,79.5,25.65,GBP,Shakespeare's Sonnets,Poetry,In stock,4,2026-10-29,2026,10,4,October,Thursday,2026-10
+13,B0295,20260518,17.46,17,9.83,296.82,167.11,129.71,43.7,GBP,Set Me Free,Young Adult,In stock,5,2026-05-18,2026,5,2,May,Monday,2026-05
+14,B0290,20260604,52.29,17,32.13,888.93,546.21,342.72,38.55,GBP,Scott Pilgrim's Precious Little Life (Scott Pilgrim #1),Sequential Art,In stock,5,2026-06-04,2026,6,2,June,Thursday,2026-06
+15,B0279,20260506,35.02,20,21.95,700.4,439.0,261.4,37.32,GBP,Rip it Up and Start Again,Music,In stock,5,2026-05-06,2026,5,2,May,Wednesday,2026-05
+16,B0251,20260621,57.25,3,33.77,171.75,101.31,70.44,41.01,GBP,"Our Band Could Be Your Life: Scenes from the American Indie Underground, 1981-1991",Music,In stock,3,2026-06-21,2026,6,2,June,Sunday,2026-06
+17,B0245,20251217,23.88,18,14.86,429.84,267.48,162.36,37.77,GBP,Olio,Poetry,In stock,1,2025-12-17,2025,12,4,December,Wednesday,2025-12
+18,B0217,20250329,37.59,2,27.1,75.18,54.2,20.98,27.91,GBP,Mesaerion: The Best Science Fiction Stories 1800-1849,Science Fiction,In stock,1,2025-03-29,2025,3,1,March,Saturday,2025-03
+19,B0193,20260728,51.33,10,28.4,513.3,284.0,229.3,44.67,GBP,Libertarianism for Beginners,Politics,In stock,2,2026-07-28,2026,7,3,July,Tuesday,2026-07
+20,B0179,20251104,45.17,12,33.44,542.04,401.28,140.76,25.97,GBP,It's Only the Himalayas,Travel,In stock,2,2025-11-04,2025,11,4,November,Tuesday,2025-11
+21,B0174,20251208,12.84,8,9.59,102.72,76.72,26.0,25.31,GBP,In Her Wake,Thriller,In stock,1,2025-12-08,2025,12,4,December,Monday,2025-12
+22,B0157,20250911,37.32,3,23.72,111.96,71.16,40.8,36.44,GBP,How Music Works,Music,In stock,2,2025-09-11,2025,9,3,September,Thursday,2025-09
+23,B0137,20250505,30.52,4,17.86,122.08,71.44,50.64,41.48,GBP,"Foolproof Preserving: A Guide to Small Batch Jams, Jellies, Pickles, Condiments, and More: A Foolproof Guide to Making Small Batch Jams, Jellies, Pickles, Condiments, and More",Food and Drink,In stock,3,2025-05-05,2025,5,2,May,Monday,2025-05
+24,B0082,20260925,25.27,17,17.39,429.59,295.63,133.96,31.18,GBP,Chase Me (Paris Nights #2),Romance,In stock,5,2026-09-25,2026,9,3,September,Friday,2026-09
+25,B0066,20260618,34.53,7,19.94,241.71,139.58,102.13,42.25,GBP,Black Dust,Romance,In stock,5,2026-06-18,2026,6,2,June,Thursday,2026-06
+26,B0064,20260316,54.64,7,34.64,382.48,242.48,140.0,36.6,GBP,Birdsong: A Story in Pictures,Childrens,In stock,3,2026-03-16,2026,3,1,March,Monday,2026-03
+27,B0040,20251002,22.5,19,17.33,427.5,329.27,98.23,22.98,GBP,America's Cradle of Quarterbacks: Western Pennsylvania's Football Factory from Johnny Unitas to Joe Montana,Default,In stock,3,2025-10-02,2025,10,4,October,Thursday,2025-10
+28,B0036,20260716,53.13,3,41.39,159.39,124.17,35.22,22.1,GBP,Aladdin and His Wonderful Lamp,Default,In stock,3,2026-07-16,2026,7,3,July,Thursday,2026-07
+29,B0493,20260108,40.3,19,29.32,765.7,557.08,208.62,27.25,GBP,Worlds Elsewhere: Journeys Around Shakespeare’s Globe,Nonfiction,In stock,5,2026-01-08,2026,1,1,January,Thursday,2026-01
+30,B0474,20251030,44.18,19,27.46,839.42,521.74,317.68,37.85,GBP,Wall and Piece,Art,In stock,4,2025-10-30,2025,10,4,October,Thursday,2025-10
+31,B0368,20251104,17.66,12,12.51,211.92,150.12,61.8,29.16,GBP,The Four Agreements: A Practical Guide to Personal Freedom,Spirituality,In stock,5,2025-11-04,2025,11,4,November,Tuesday,2025-11
+32,B0366,20250605,31.05,4,22.12,124.2,88.48,35.72,28.76,GBP,The Five Love Languages: How to Express Heartfelt Commitment to Your Mate,Nonfiction,In stock,3,2025-06-05,2025,6,2,June,Thursday,2025-06
+33,B0361,20250304,23.82,4,15.23,95.28,60.92,34.36,36.06,GBP,The Elephant Tree,Thriller,In stock,5,2025-03-04,2025,3,1,March,Tuesday,2025-03
+34,B0344,20260114,36.89,6,25.73,221.34,154.38,66.96,30.25,GBP,The Bear and the Piano,Childrens,In stock,1,2026-01-14,2026,1,1,January,Wednesday,2026-01
+35,B0313,20260830,15.94,12,8.81,191.28,105.72,85.56,44.73,GBP,Sophie's World,Philosophy,In stock,5,2026-08-30,2026,8,3,August,Sunday,2026-08
+36,B0256,20250213,33.29,4,19.91,133.16,79.64,53.52,40.19,GBP,Penny Maybe,Default,In stock,3,2025-02-13,2025,2,1,February,Thursday,2025-02
+37,B0216,20260810,18.02,10,12.09,180.2,120.9,59.3,32.91,GBP,Maude (1883-1993):She Grew Up with the country,Default,In stock,2,2026-08-10,2026,8,3,August,Monday,2026-08
+38,B0173,20260720,19.63,3,11.54,58.89,34.62,24.27,41.21,GBP,"In a Dark, Dark Wood",Mystery,In stock,1,2026-07-20,2026,7,3,July,Monday,2026-07
+39,B0060,20250709,52.22,11,30.71,574.42,337.81,236.61,41.19,GBP,Behind Closed Doors,Thriller,In stock,4,2025-07-09,2025,7,3,July,Wednesday,2025-07
+40,B0497,20260308,33.63,1,24.97,33.63,24.97,8.66,25.75,GBP,You can't bury them all: Poems,Poetry,In stock,2,2026-03-08,2026,3,1,March,Sunday,2026-03
+41,B0305,20250423,57.31,15,44.56,859.65,668.4,191.25,22.25,GBP,Slow States of Collapse: Poems,Poetry,In stock,3,2025-04-23,2025,4,2,April,Wednesday,2025-04
+42,B0275,20260602,26.41,2,17.9,52.82,35.8,17.02,32.22,GBP,Reasons to Stay Alive,Nonfiction,In stock,2,2026-06-02,2026,6,2,June,Tuesday,2026-06
+43,B0267,20260424,47.61,4,35.37,190.44,141.48,48.96,25.71,GBP,Private Paris (Private #10),Fiction,In stock,5,2026-04-24,2026,4,2,April,Friday,2026-04
+44,B0002,20250831,23.11,4,17.97,92.44,71.88,20.56,22.24,GBP,#HigherSelfie: Wake Up Your Life. Free Your Soul. Find Your Tribe.,Nonfiction,In stock,5,2025-08-31,2025,8,3,August,Sunday,2025-08
+45,B0490,20250216,45.07,17,26.26,766.19,446.42,319.77,41.74,GBP,Without Borders (Wanderlove #1),New Adult,In stock,2,2025-02-16,2025,2,1,February,Sunday,2025-02
+46,B0482,20261025,31.77,2,20.75,63.54,41.5,22.04,34.69,GBP,When We Collided,Contemporary,In stock,1,2026-10-25,2026,10,4,October,Sunday,2026-10
+47,B0478,20251101,50.27,9,32.19,452.43,289.71,162.72,35.97,GBP,"We Love You, Charlie Freeman",Fiction,In stock,5,2025-11-01,2025,11,4,November,Saturday,2025-11
+48,B0471,20260903,14.27,12,8.11,171.24,97.32,73.92,43.17,GBP,Untitled Collection: Sabbath Poems 2014,Poetry,In stock,4,2026-09-03,2026,9,3,September,Thursday,2026-09
+49,B0469,20260409,44.18,11,31.97,485.98,351.67,134.31,27.64,GBP,"Unseen City: The Majesty of Pigeons, the Discreet Charm of Snails & Other Wonders of the Urban Wilderness",Nonfiction,In stock,4,2026-04-09,2026,4,2,April,Thursday,2026-04
+50,B0466,20260616,18.78,14,12.2,262.92,170.8,92.12,35.04,GBP,Unicorn Tracks,Fantasy,In stock,3,2026-06-16,2026,6,2,June,Tuesday,2026-06
+51,B0462,20260604,25.52,17,16.79,433.84,285.43,148.41,34.21,GBP,"Unbound: How Eight Technologies Made Us Human, Transformed Society, and Brought Our World to the Brink",History,In stock,1,2026-06-04,2026,6,2,June,Thursday,2026-06
+52,B0459,20250513,16.28,8,9.52,130.24,76.16,54.08,41.52,GBP,Tsubasa: WoRLD CHRoNiCLE 2 (Tsubasa WoRLD CHRoNiCLE #2),Sequential Art,In stock,1,2025-05-13,2025,5,2,May,Tuesday,2025-05
+53,B0453,20250906,31.12,17,18.41,529.04,312.97,216.07,40.84,GBP,Throwing Rocks at the Google Bus: How Growth Became the Enemy of Prosperity,Nonfiction,In stock,3,2025-09-06,2025,9,3,September,Saturday,2025-09
+54,B0449,20251115,19.49,7,14.79,136.43,103.53,32.9,24.11,GBP,This One Summer,Sequential Art,In stock,4,2025-11-15,2025,11,4,November,Saturday,2025-11
+55,B0446,20251206,17.27,20,9.68,345.4,193.6,151.8,43.95,GBP,Thirst,Fiction,In stock,5,2025-12-06,2025,12,4,December,Saturday,2025-12
+56,B0434,20250130,19.09,11,11.52,209.99,126.72,83.27,39.65,GBP,The Torch Is Passed: A Harding Family Story,Add a comment,In stock,1,2025-01-30,2025,1,1,January,Thursday,2025-01
+57,B0421,20260109,56.13,15,34.64,841.95,519.6,322.35,38.29,GBP,The Secret of Dreadwillow Carse,Childrens,In stock,1,2026-01-09,2026,1,1,January,Friday,2026-01
+58,B0412,20250416,56.41,18,37.39,1015.38,673.02,342.36,33.72,GBP,"The Pioneer Woman Cooks: Dinnertime: Comfort Classics, Freezer Food, 16-Minute Meals, and Other Delicious Ways to Solve Supper!",Food and Drink,In stock,1,2025-04-16,2025,4,2,April,Wednesday,2025-04
+59,B0411,20260523,56.5,16,38.7,904.0,619.2,284.8,31.5,GBP,The Past Never Ends,Mystery,In stock,4,2026-05-23,2026,5,2,May,Saturday,2026-05
+60,B0406,20260412,45.22,18,30.0,813.96,540.0,273.96,33.66,GBP,The Natural History of Us (The Fine Art of Pretending #2),Young Adult,In stock,3,2026-04-12,2026,4,2,April,Sunday,2026-04
+61,B0405,20260923,38.16,11,21.73,419.76,239.03,180.73,43.06,GBP,The Nameless City (The Nameless City #1),Sequential Art,In stock,4,2026-09-23,2026,9,3,September,Wednesday,2026-09
+62,B0404,20260524,54.11,1,32.79,54.11,32.79,21.32,39.4,GBP,The Murder That Never Was (Forensic Instincts #5),Fiction,In stock,3,2026-05-24,2026,5,2,May,Sunday,2026-05
+63,B0402,20250908,42.96,10,31.96,429.6,319.6,110.0,25.61,GBP,The Most Perfect Thing: Inside (and Outside) a Bird's Egg,Science,In stock,4,2025-09-08,2025,9,3,September,Monday,2025-09
+64,B0399,20261023,23.89,4,16.64,95.56,66.56,29.0,30.35,GBP,"The Mindfulness and Acceptance Workbook for Anxiety: A Guide to Breaking Free from Anxiety, Phobias, and Worry Using Acceptance and Commitment Therapy",Add a comment,In stock,4,2026-10-23,2026,10,4,October,Friday,2026-10
+65,B0386,20251008,16.77,18,11.73,301.86,211.14,90.72,30.05,GBP,The Life-Changing Magic of Tidying Up: The Japanese Art of Decluttering and Organizing,Nonfiction,In stock,3,2025-10-08,2025,10,4,October,Wednesday,2025-10
+66,B0383,20250811,20.59,5,14.5,102.95,72.5,30.45,29.58,GBP,"The Inefficiency Assassin: Time Management Tactics for Working Smarter, Not Longer",Default,In stock,5,2025-08-11,2025,8,3,August,Monday,2025-08
+67,B0376,20260911,37.13,5,26.94,185.65,134.7,50.95,27.44,GBP,The Gutsy Girl: Escapades for Your Life of Epic Adventure,Nonfiction,In stock,1,2026-09-11,2026,9,3,September,Friday,2026-09
+68,B0360,20250911,56.06,5,31.58,280.3,157.9,122.4,43.67,GBP,The Electric Pencil: Drawings from Inside State Hospital No. 3,Nonfiction,In stock,1,2025-09-11,2025,9,3,September,Thursday,2025-09
+69,B0354,20250222,58.11,13,36.86,755.43,479.18,276.25,36.57,GBP,The Death of Humanity: and the Case for Life,Philosophy,In stock,4,2025-02-22,2025,2,1,February,Saturday,2025-02
+70,B0349,20251117,49.05,12,33.06,588.6,396.72,191.88,32.6,GBP,"The Bulletproof Diet: Lose up to a Pound a Day, Reclaim Energy and Focus, Upgrade Your Life",Health,In stock,3,2025-11-17,2025,11,4,November,Monday,2025-11
+71,B0338,20260628,40.76,19,25.59,774.44,486.21,288.23,37.22,GBP,The Art Forger,Add a comment,In stock,3,2026-06-28,2026,6,2,June,Sunday,2026-06
+72,B0334,20250510,19.73,9,14.68,177.57,132.12,45.45,25.6,GBP,The Age of Genius: The Seventeenth Century and the Birth of the Modern Mind,History,In stock,1,2025-05-10,2025,5,2,May,Saturday,2025-05
+73,B0333,20251113,32.24,6,21.31,193.44,127.86,65.58,33.9,GBP,The Activist's Tao Te Ching: Ancient Advice for a Modern Revolution,Spirituality,In stock,5,2025-11-13,2025,11,4,November,Thursday,2025-11
+74,B0318,20250330,41.83,1,30.4,41.83,30.4,11.43,27.32,GBP,Spark Joy: An Illustrated Master Class on the Art of Organizing and Tidying Up,Nonfiction,In stock,4,2025-03-30,2025,3,1,March,Sunday,2025-03
+75,B0315,20260414,39.58,1,29.53,39.58,29.53,10.05,25.39,GBP,Soul Reader,Default,In stock,2,2026-04-14,2026,4,2,April,Tuesday,2026-04
+76,B0293,20251121,39.25,8,26.14,314.0,209.12,104.88,33.4,GBP,Security,Horror,In stock,2,2025-11-21,2025,11,4,November,Friday,2025-11
+77,B0286,20250814,25.02,19,19.0,475.38,361.0,114.38,24.06,GBP,"Saga, Volume 6 (Saga (Collected Editions) #6)",Fantasy,In stock,3,2025-08-14,2025,8,3,August,Thursday,2025-08
+78,B0285,20250604,51.04,11,34.96,561.44,384.56,176.88,31.5,GBP,"Saga, Volume 5 (Saga (Collected Editions) #5)",Sequential Art,In stock,2,2025-06-04,2025,6,2,June,Wednesday,2025-06
+79,B0278,20260121,19.83,18,14.78,356.94,266.04,90.9,25.47,GBP,Reskilling America: Learning to Labor in the Twenty-First Century,Nonfiction,In stock,2,2026-01-21,2026,1,1,January,Wednesday,2026-01
+80,B0274,20260403,50.4,3,31.67,151.2,95.01,56.19,37.16,GBP,"Rat Queens, Vol. 3: Demons (Rat Queens (Collected Editions) #11-15)",Sequential Art,In stock,3,2026-04-03,2026,4,2,April,Friday,2026-04
+81,B0266,20261005,13.61,2,9.05,27.22,18.1,9.12,33.5,GBP,"Princess Jellyfish 2-in-1 Omnibus, Vol. 01 (Princess Jellyfish 2-in-1 Omnibus #1)",Sequential Art,In stock,5,2026-10-05,2026,10,4,October,Monday,2026-10
+82,B0265,20251026,13.34,17,8.97,226.78,152.49,74.29,32.76,GBP,Princess Between Worlds (Wide-Awake Princess #5),Fantasy,In stock,5,2025-10-26,2025,10,4,October,Sunday,2025-10
+83,B0263,20250420,18.97,3,10.89,56.91,32.67,24.24,42.59,GBP,"Pop Gun War, Volume 1: Gift",Sequential Art,In stock,1,2025-04-20,2025,4,2,April,Sunday,2025-04
+84,B0262,20260723,36.28,2,23.28,72.56,46.56,26.0,35.83,GBP,"Political Suicide: Missteps, Peccadilloes, Bad Calls, Backroom Hijinx, Sordid Pasts, Rotten Breaks, and Just Plain Dumb Mistakes in the Annals of American Politics",History,In stock,2,2026-07-23,2026,7,3,July,Thursday,2026-07
+85,B0255,20260307,10.16,9,7.73,91.44,69.57,21.87,23.92,GBP,Patience,Sequential Art,In stock,3,2026-03-07,2026,3,1,March,Saturday,2026-03
+86,B0253,20260424,15.44,19,10.73,293.36,203.87,89.49,30.51,GBP,"Outcast, Vol. 1: A Darkness Surrounds Him (Outcast #1)",Sequential Art,In stock,4,2026-04-24,2026,4,2,April,Friday,2026-04
+87,B0250,20250308,48.41,14,28.6,677.74,400.4,277.34,40.92,GBP,orange: The Complete Collection 1 (orange: The Complete Collection #1),Sequential Art,In stock,1,2025-03-08,2025,3,1,March,Saturday,2025-03
+88,B0249,20250802,46.35,2,29.1,92.7,58.2,34.5,37.22,GBP,Online Marketing for Busy Authors: A Step-By-Step Guide,Self Help,In stock,1,2025-08-02,2025,8,3,August,Saturday,2025-08
+89,B0246,20260609,14.07,17,8.36,239.19,142.12,97.07,40.58,GBP,On a Midnight Clear,Add a comment,In stock,3,2026-06-09,2026,6,2,June,Tuesday,2026-06
+90,B0242,20260723,14.86,17,8.26,252.62,140.42,112.2,44.41,GBP,Obsidian (Lux #1),Young Adult,In stock,2,2026-07-23,2026,7,3,July,Thursday,2026-07
+91,B0234,20251025,33.37,17,25.47,567.29,432.99,134.3,23.67,GBP,My Paris Kitchen: Recipes and Stories,Food and Drink,In stock,2,2025-10-25,2025,10,4,October,Saturday,2025-10
+92,B0215,20260704,56.4,19,36.83,1071.6,699.77,371.83,34.7,GBP,Masks and Shadows,Fantasy,In stock,2,2026-07-04,2026,7,3,July,Saturday,2026-07
+93,B0213,20260729,14.02,5,8.7,70.1,43.5,26.6,37.95,GBP,"Mama Tried: Traditional Italian Cooking for the Screwed, Crude, Vegan, and Tattooed",Food and Drink,In stock,4,2026-07-29,2026,7,3,July,Wednesday,2026-07
+94,B0210,20250922,46.91,20,32.26,938.2,645.2,293.0,31.23,GBP,"Lumberjanes, Vol. 2: Friendship to the Max (Lumberjanes #5-8)",Sequential Art,In stock,2,2025-09-22,2025,9,3,September,Monday,2025-09
+95,B0209,20260906,45.61,7,25.16,319.27,176.12,143.15,44.84,GBP,"Lumberjanes, Vol. 1: Beware the Kitten Holy (Lumberjanes #1-4)",Sequential Art,In stock,3,2026-09-06,2026,9,3,September,Sunday,2026-09
+96,B0208,20250716,19.92,17,12.23,338.64,207.91,130.73,38.6,GBP,Lumberjanes Vol. 3: A Terrible Plan (Lumberjanes #9-12),Sequential Art,In stock,2,2025-07-16,2025,7,3,July,Wednesday,2025-07
+97,B0189,20250613,40.11,12,28.55,481.32,342.6,138.72,28.82,GBP,"Layered: Baking, Building, and Styling Spectacular Cakes",Food and Drink,In stock,1,2025-06-13,2025,6,2,June,Friday,2025-06
+98,B0182,20260412,53.9,16,37.5,862.4,600.0,262.4,30.43,GBP,Judo: Seven Steps to Black Belt (an Introductory Guide for Beginners),Add a comment,In stock,2,2026-04-12,2026,4,2,April,Sunday,2026-04
+99,B0181,20260311,35.67,13,27.67,463.71,359.71,104.0,22.43,GBP,Join,Science Fiction,In stock,5,2026-03-11,2026,3,1,March,Wednesday,2026-03
+100,B0175,20250406,22.0,13,15.24,286.0,198.12,87.88,30.73,GBP,In the Country We Love: My Family Divided,Nonfiction,In stock,4,2025-04-06,2025,4,2,April,Sunday,2025-04
+101,B0172,20260723,57.36,13,37.85,745.68,492.05,253.63,34.01,GBP,Immunity: How Elie Metchnikoff Changed the Course of Modern Medicine,Science,In stock,5,2026-07-23,2026,7,3,July,Thursday,2026-07
+102,B0167,20250517,29.17,16,21.15,466.72,338.4,128.32,27.49,GBP,"I Hate Fairyland, Vol. 1: Madly Ever After (I Hate Fairyland (Compilations) #1-5)",Sequential Art,In stock,2,2025-05-17,2025,5,2,May,Saturday,2025-05
+103,B0164,20260704,54.63,15,41.4,819.45,621.0,198.45,24.22,GBP,I am a Hero Omnibus Volume 1,Sequential Art,In stock,3,2026-07-04,2026,7,3,July,Saturday,2026-07
+104,B0158,20250106,46.03,3,32.95,138.09,98.85,39.24,28.42,GBP,How to Be Miserable: 40 Strategies You Already Use,Self Help,In stock,1,2025-01-06,2025,1,1,January,Monday,2025-01
+105,B0152,20260629,33.97,17,26.21,577.49,445.57,131.92,22.84,GBP,Her Backup Boyfriend (The Sorensen Family #1),Romance,In stock,1,2026-06-29,2026,6,2,June,Monday,2026-06
+106,B0144,20260622,22.11,11,16.14,243.21,177.54,65.67,27.0,GBP,"Giant Days, Vol. 2 (Giant Days #5-8)",Sequential Art,In stock,2,2026-06-22,2026,6,2,June,Monday,2026-06
+107,B0138,20260617,29.69,7,22.25,207.83,155.75,52.08,25.06,GBP,Forever and Forever: The Courtship of Henry Longfellow and Fanny Appleton,Historical Fiction,In stock,3,2026-06-17,2026,6,2,June,Wednesday,2026-06
+108,B0134,20260331,15.97,11,9.2,175.67,101.2,74.47,42.39,GBP,First and First (Five Boroughs #3),Romance,In stock,4,2026-03-31,2026,3,1,March,Tuesday,2026-03
+109,B0132,20251119,21.96,20,15.78,439.2,315.6,123.6,28.14,GBP,Fifty Shades Darker (Fifty Shades #2),Romance,In stock,1,2025-11-19,2025,11,4,November,Wednesday,2025-11
+110,B0126,20260427,54.35,18,35.39,978.3,637.02,341.28,34.89,GBP,Everydata: The Misinformation Hidden in the Little Data You Consume Every Day,Nonfiction,In stock,2,2026-04-27,2026,4,2,April,Monday,2026-04
+111,B0110,20250709,37.97,17,25.71,645.49,437.07,208.42,32.29,GBP,"Don't Be a Jerk: And Other Practical Advice from Dogen, Japan's Greatest Zen Master",Religion,In stock,2,2025-07-09,2025,7,3,July,Wednesday,2025-07
+112,B0098,20260618,51.99,10,36.42,519.9,364.2,155.7,29.95,GBP,Danganronpa Volume 1,Sequential Art,In stock,4,2026-06-18,2026,6,2,June,Thursday,2026-06
+113,B0096,20260115,43.29,16,33.47,692.64,535.52,157.12,22.68,GBP,Crown of Midnight (Throne of Glass #2),Fantasy,In stock,3,2026-01-15,2026,1,1,January,Thursday,2026-01
+114,B0092,20251110,36.72,8,28.51,293.76,228.08,65.68,22.36,GBP,"Codename Baboushka, Volume 1: The Conclave of Death",Sequential Art,In stock,4,2025-11-10,2025,11,4,November,Monday,2025-11
+115,B0076,20251212,17.08,14,10.53,239.12,147.42,91.7,38.35,GBP,Camp Midnight,Sequential Art,In stock,4,2025-12-12,2025,12,4,December,Friday,2025-12
+116,B0075,20260124,29.14,13,20.94,378.82,272.22,106.6,28.14,GBP,Call the Nurse: True Stories of a Country Nurse on a Scottish Isle,Nonfiction,In stock,5,2026-01-24,2026,1,1,January,Saturday,2026-01
+117,B0073,20250126,28.81,5,20.82,144.05,104.1,39.95,27.73,GBP,Burning,Young Adult,In stock,3,2025-01-26,2025,1,1,January,Sunday,2025-01
+118,B0069,20250406,49.46,6,31.14,296.76,186.84,109.92,37.04,GBP,Bossypants,Default,In stock,2,2025-04-06,2025,4,2,April,Sunday,2025-04
+119,B0065,20250617,37.92,2,21.94,75.84,43.88,31.96,42.14,GBP,"Bitch Planet, Vol. 1: Extraordinary Machine (Bitch Planet (Collected Editions))",Sequential Art,In stock,2,2025-06-17,2025,6,2,June,Tuesday,2025-06
+120,B0050,20250320,28.09,3,15.71,84.27,47.13,37.14,44.07,GBP,"Avatar: The Last Airbender: Smoke and Shadow, Part 3 (Smoke and Shadow #3)",Fantasy,In stock,2,2025-03-20,2025,3,1,March,Thursday,2025-03
+121,B0037,20251028,30.81,9,22.45,277.29,202.05,75.24,27.13,GBP,Algorithms to Live By: The Computer Science of Human Decisions,Nonfiction,In stock,1,2025-10-28,2025,10,4,October,Tuesday,2025-10
+122,B0031,20260402,42.95,10,28.46,429.5,284.6,144.9,33.74,GBP,A World of Flavor: Your Gluten Free Passport,Default,In stock,1,2026-04-02,2026,4,2,April,Thursday,2026-04
+123,B0026,20260323,56.76,4,44.08,227.04,176.32,50.72,22.34,GBP,"A Piece of Sky, a Grain of Rice: A Memoir in Four Meditations",Default,In stock,5,2026-03-23,2026,3,1,March,Monday,2026-03
+124,B0022,20251118,16.64,9,10.93,149.76,98.37,51.39,34.31,GBP,A Murder in Time,Mystery,In stock,1,2025-11-18,2025,11,4,November,Tuesday,2025-11
+125,B0015,20260808,55.53,13,43.03,721.89,559.39,162.5,22.51,GBP,A Flight of Arrows (The Pathfinders #2),Historical Fiction,In stock,5,2026-08-08,2026,8,3,August,Saturday,2026-08
+126,B0014,20260122,28.13,5,18.13,140.65,90.65,50.0,35.55,GBP,A Fierce and Subtle Poison,Young Adult,In stock,4,2026-01-22,2026,1,1,January,Thursday,2026-01
+127,B0012,20250224,52.37,7,38.36,366.59,268.52,98.07,26.75,GBP,A Court of Thorns and Roses (A Court of Thorns and Roses #1),Fantasy,In stock,1,2025-02-24,2025,2,1,February,Monday,2025-02
+128,B0003,20260607,54.0,8,30.75,432.0,246.0,186.0,43.06,GBP,(Un)Qualified: How God Uses Broken People to Do Big Things,Christian,In stock,5,2026-06-07,2026,6,2,June,Sunday,2026-06
+129,B0496,20260128,21.87,11,14.82,240.57,163.02,77.55,32.24,GBP,You Are What You Love: The Spiritual Power of Habit,Religion,In stock,4,2026-01-28,2026,1,1,January,Wednesday,2026-01
+130,B0489,20260310,43.3,8,31.8,346.4,254.4,92.0,26.56,GBP,"William Shakespeare's Star Wars: Verily, A New Hope (William Shakespeare's Star Wars #4)",Science Fiction,In stock,4,2026-03-10,2026,3,1,March,Tuesday,2026-03
+131,B0460,20260122,21.04,15,16.05,315.6,240.75,74.85,23.72,GBP,Tuesday Nights in 1980,Fiction,In stock,2,2026-01-22,2026,1,1,January,Thursday,2026-01
+132,B0457,20260114,41.6,7,30.75,291.2,215.25,75.95,26.08,GBP,Tracing Numbers on a Train,Default,In stock,3,2026-01-14,2026,1,1,January,Wednesday,2026-01
+133,B0451,20250303,35.07,9,19.59,315.63,176.31,139.32,44.14,GBP,Throne of Glass (Throne of Glass #1),Fantasy,In stock,3,2025-03-03,2025,3,1,March,Monday,2025-03
+134,B0450,20260117,59.64,8,37.91,477.12,303.28,173.84,36.44,GBP,Thomas Jefferson and the Tripoli Pirates: The Forgotten War That Changed American History,History,In stock,1,2026-01-17,2026,1,1,January,Saturday,2026-01
+135,B0447,20260627,52.72,4,29.59,210.88,118.36,92.52,43.87,GBP,Thirteen Reasons Why,Default,In stock,1,2026-06-27,2026,6,2,June,Saturday,2026-06
+136,B0440,20250727,58.08,14,33.4,813.12,467.6,345.52,42.49,GBP,The White Cat and the Monk: A Retelling of the Poem “Pangur Bán”,Childrens,In stock,4,2025-07-27,2025,7,3,July,Sunday,2025-07
+137,B0437,20260216,24.12,5,17.01,120.6,85.05,35.55,29.48,GBP,The Wedding Dress,Romance,In stock,1,2026-02-16,2026,2,1,February,Monday,2026-02
+138,B0436,20250122,42.15,6,30.1,252.9,180.6,72.3,28.59,GBP,The Vacationers,Fiction,In stock,4,2025-01-22,2025,1,1,January,Wednesday,2025-01
+139,B0431,20250826,12.61,16,9.18,201.76,146.88,54.88,27.2,GBP,The Third Wave: An Entrepreneur’s Vision of the Future,Business,In stock,5,2025-08-26,2025,8,3,August,Tuesday,2025-08
+140,B0429,20251026,17.44,19,13.06,331.36,248.14,83.22,25.11,GBP,The Stranger,Philosophy,In stock,4,2025-10-26,2025,10,4,October,Sunday,2025-10
+141,B0423,20261103,33.14,14,23.86,463.96,334.04,129.92,28.0,GBP,The Shadow Hero (The Shadow Hero),Sequential Art,In stock,1,2026-11-03,2026,11,4,November,Tuesday,2026-11
+142,B0420,20250527,27.37,19,20.1,520.03,381.9,138.13,26.56,GBP,The Secret (The Secret #1),Default,In stock,4,2025-05-27,2025,5,2,May,Tuesday,2025-05
+143,B0417,20250708,51.36,18,28.83,924.48,518.94,405.54,43.87,GBP,The Regional Office Is Under Attack!,Fiction,In stock,5,2025-07-08,2025,7,3,July,Tuesday,2025-07
+144,B0416,20251007,36.0,10,21.74,360.0,217.4,142.6,39.61,GBP,The Psychopath Test: A Journey Through the Madness Industry,Default,In stock,2,2025-10-07,2025,10,4,October,Tuesday,2025-10
+145,B0415,20261109,10.65,16,7.38,170.4,118.08,52.32,30.7,GBP,The Project,Science Fiction,In stock,1,2026-11-09,2026,11,4,November,Monday,2026-11
+146,B0414,20260806,43.54,7,32.54,304.78,227.78,77.0,25.26,GBP,The Power of Now: A Guide to Spiritual Enlightenment,Nonfiction,In stock,2,2026-08-06,2026,8,3,August,Thursday,2026-08
+147,B0410,20250124,38.21,10,21.06,382.1,210.6,171.5,44.88,GBP,The Omnivore's Dilemma: A Natural History of Four Meals,Nonfiction,In stock,2,2025-01-24,2025,1,1,January,Friday,2025-01
+148,B0407,20250609,37.34,11,24.96,410.74,274.56,136.18,33.15,GBP,The Nerdy Nummies Cookbook: Sweet Treats for the Geek in All of Us,Food and Drink,In stock,5,2025-06-09,2025,6,2,June,Monday,2025-06
+149,B0403,20260716,44.1,20,31.12,882.0,622.4,259.6,29.43,GBP,The Murder of Roger Ackroyd (Hercule Poirot #4),Mystery,In stock,4,2026-07-16,2026,7,3,July,Thursday,2026-07
+150,B0400,20250209,43.29,17,24.1,735.93,409.7,326.23,44.33,GBP,The Mistake (Off-Campus #2),New Adult,In stock,3,2025-02-09,2025,2,1,February,Sunday,2025-02
+151,B0396,20260808,55.85,10,35.87,558.5,358.7,199.8,35.77,GBP,The Matchmaker's Playbook (Wingmen Inc. #1),New Adult,In stock,1,2026-08-08,2026,8,3,August,Saturday,2026-08
+152,B0392,20250712,37.6,14,28.43,526.4,398.02,128.38,24.39,GBP,The Love and Lemons Cookbook: An Apple-to-Zucchini Celebration of Impromptu Cooking,Food and Drink,In stock,2,2025-07-12,2025,7,3,July,Saturday,2025-07
+153,B0391,20260919,10.97,5,7.73,54.85,38.65,16.2,29.54,GBP,The Long Shadow of Small Ghosts: Murder and Memory in an American City,Crime,In stock,1,2026-09-19,2026,9,3,September,Saturday,2026-09
+154,B0384,20250720,41.82,17,25.29,710.94,429.93,281.01,39.53,GBP,The Kite Runner,Default,In stock,4,2025-07-20,2025,7,3,July,Sunday,2025-07
+155,B0380,20251024,36.95,12,27.57,443.4,330.84,112.56,25.39,GBP,The House by the Lake,Historical Fiction,In stock,1,2025-10-24,2025,10,4,October,Friday,2025-10
+156,B0371,20260329,44.28,11,27.9,487.08,306.9,180.18,36.99,GBP,The Glittering Court (The Glittering Court #1),Fantasy,In stock,1,2026-03-29,2026,3,1,March,Sunday,2026-03
+157,B0370,20250328,55.02,16,41.06,880.32,656.96,223.36,25.37,GBP,The Girl on the Train,Default,In stock,2,2025-03-28,2025,3,1,March,Friday,2025-03
+158,B0369,20260116,17.24,13,10.67,224.12,138.71,85.41,38.11,GBP,The Genius of Birds,Nonfiction,In stock,1,2026-01-16,2026,1,1,January,Friday,2026-01
+159,B0362,20251211,23.15,2,15.88,46.3,31.76,14.54,31.4,GBP,The Emerald Mystery,Default,In stock,2,2025-12-11,2025,12,4,December,Thursday,2025-12
+160,B0352,20260620,41.25,6,26.45,247.5,158.7,88.8,35.88,GBP,The Cookies & Cups Cookbook: 125+ sweet & savory recipes reminding you to Always Eat Dessert First,Food and Drink,In stock,1,2026-06-20,2026,6,2,June,Saturday,2026-06
+161,B0348,20261112,32.0,4,19.62,128.0,78.48,49.52,38.69,GBP,The Bridge to Consciousness: I'm Writing the Bridge Between Science and Our Old and New Beliefs.,Default,In stock,3,2026-11-12,2026,11,4,November,Thursday,2026-11
+162,B0341,20260330,38.49,15,29.02,577.35,435.3,142.05,24.6,GBP,The Artist's Way: A Spiritual Path to Higher Creativity,Nonfiction,In stock,5,2026-03-30,2026,3,1,March,Monday,2026-03
+163,B0340,20251007,33.34,1,19.78,33.34,19.78,13.56,40.67,GBP,The Art of War,Default,In stock,5,2025-10-07,2025,10,4,October,Tuesday,2025-10
+164,B0336,20251005,10.93,5,6.22,54.65,31.1,23.55,43.09,GBP,The Argonauts,Autobiography,In stock,2,2025-10-05,2025,10,4,October,Sunday,2025-10
+165,B0331,20251013,27.55,12,17.32,330.6,207.84,122.76,37.13,GBP,The 10% Entrepreneur: Live Your Startup Dream Without Quitting Your Day Job,Business,In stock,3,2025-10-13,2025,10,4,October,Monday,2025-10
+166,B0323,20260710,55.99,14,40.04,783.86,560.56,223.3,28.49,GBP,Suddenly in Love (Lake Haven #1),Romance,In stock,2,2026-07-10,2026,7,3,July,Friday,2026-07
+167,B0312,20250808,16.24,11,11.95,178.64,131.45,47.19,26.42,GBP,Something More Than This,Romance,In stock,4,2025-08-08,2025,8,3,August,Friday,2025-08
+168,B0310,20250425,26.12,18,20.37,470.16,366.66,103.5,22.01,GBP,Soft Apocalypse,Science Fiction,In stock,2,2025-04-25,2025,4,2,April,Friday,2025-04
+169,B0309,20250817,12.23,19,7.56,232.37,143.64,88.73,38.18,GBP,So You've Been Publicly Shamed,Nonfiction,In stock,2,2025-08-17,2025,8,3,August,Sunday,2025-08
+170,B0301,20250116,23.99,3,15.45,71.97,46.35,25.62,35.6,GBP,Shoe Dog: A Memoir by the Creator of NIKE,Business,In stock,2,2025-01-16,2025,1,1,January,Thursday,2025-01
+171,B0300,20250314,29.06,20,16.9,581.2,338.0,243.2,41.84,GBP,"Shobu Samurai, Project Aryoku (#3)",Add a comment,In stock,3,2025-03-14,2025,3,1,March,Friday,2025-03
+172,B0292,20250303,20.27,13,13.83,263.51,179.79,83.72,31.77,GBP,Secrets and Lace (Fatal Hearts #1),Default,In stock,1,2025-03-03,2025,3,1,March,Monday,2025-03
+173,B0289,20260611,43.55,13,33.94,566.15,441.22,124.93,22.07,GBP,Scarlett Epstein Hates It Here,Young Adult,In stock,5,2026-06-11,2026,6,2,June,Thursday,2026-06
+174,B0283,20260509,36.94,2,26.27,73.88,52.54,21.34,28.88,GBP,Romero and Juliet: A Tragic Tale of Love and Zombies,Default,In stock,1,2026-05-09,2026,5,2,May,Saturday,2026-05
+175,B0277,20260421,20.47,13,14.06,266.11,182.78,83.33,31.31,GBP,Redeeming Love,Christian Fiction,In stock,5,2026-04-21,2026,4,2,April,Tuesday,2026-04
+176,B0264,20251112,41.06,15,26.29,615.9,394.35,221.55,35.97,GBP,Poses for Artists Volume 1 - Dynamic and Sitting Poses: An Essential Reference for Figure Drawing and the Human Form,Default,In stock,1,2025-11-12,2025,11,4,November,Wednesday,2025-11
+177,B0260,20260505,14.19,12,10.79,170.28,129.48,40.8,23.96,GBP,Poems That Make Grown Women Cry,Poetry,In stock,4,2026-05-05,2026,5,2,May,Tuesday,2026-05
+178,B0239,20250421,38.28,2,25.43,76.56,50.86,25.7,33.57,GBP,"Nightingale, Sing",Young Adult,In stock,1,2025-04-21,2025,4,2,April,Monday,2025-04
+179,B0238,20260908,41.05,11,23.85,451.55,262.35,189.2,41.9,GBP,Night Sky with Exit Wounds,Poetry,In stock,1,2026-09-08,2026,9,3,September,Tuesday,2026-09
+180,B0227,20251209,30.25,19,19.18,574.75,364.42,210.33,36.6,GBP,Mrs. Houdini,Historical Fiction,In stock,5,2025-12-09,2025,12,4,December,Tuesday,2025-12
+181,B0221,20261003,28.26,15,15.98,423.9,239.7,184.2,43.45,GBP,Modern Romance,Add a comment,In stock,5,2026-10-03,2026,10,4,October,Saturday,2026-10
+182,B0219,20250415,10.76,3,6.42,32.28,19.26,13.02,40.33,GBP,Miss Peregrine’s Home for Peculiar Children (Miss Peregrine’s Peculiar Children #1),Default,In stock,1,2025-04-15,2025,4,2,April,Tuesday,2025-04
+183,B0201,20251206,16.85,20,9.34,337.0,186.8,150.2,44.57,GBP,Louisa: The Extraordinary Life of Mrs. Adams,Biography,In stock,2,2025-12-06,2025,12,4,December,Saturday,2025-12
+184,B0197,20260421,13.47,20,8.81,269.4,176.2,93.2,34.6,GBP,Little Red,Childrens,In stock,3,2026-04-21,2026,4,2,April,Tuesday,2026-04
+185,B0194,20251205,48.56,4,33.8,194.24,135.2,59.04,30.4,GBP,Library of Souls (Miss Peregrine’s Peculiar Children #3),Young Adult,In stock,5,2025-12-05,2025,12,4,December,Friday,2025-12
+186,B0188,20251101,19.15,17,12.04,325.55,204.68,120.87,37.13,GBP,Large Print Heart of the Pride,Default,In stock,2,2025-11-01,2025,11,4,November,Saturday,2025-11
+187,B0166,20250424,57.36,9,37.09,516.24,333.81,182.43,35.34,GBP,I Had a Nice Time And Other Lies...: How to find love & sh*t like that,Womens Fiction,In stock,4,2025-04-24,2025,4,2,April,Thursday,2025-04
+188,B0156,20250918,42.98,12,33.12,515.76,397.44,118.32,22.94,GBP,Hollow City (Miss Peregrine’s Peculiar Children #2),Fantasy,In stock,1,2025-09-18,2025,9,3,September,Thursday,2025-09
+189,B0149,20250613,22.16,9,16.02,199.44,144.18,55.26,27.71,GBP,Grumbles,Default,In stock,2,2025-06-13,2025,6,2,June,Friday,2025-06
+190,B0141,20250725,49.43,16,33.34,790.88,533.44,257.44,32.55,GBP,Full Moon over Noah’s Ark: An Odyssey to Mount Ararat and Beyond,Travel,In stock,4,2025-07-25,2025,7,3,July,Friday,2025-07
+191,B0139,20260412,29.99,20,18.46,599.8,369.2,230.6,38.45,GBP,Frostbite (Vampire Academy #2),Young Adult,In stock,5,2026-04-12,2026,4,2,April,Sunday,2026-04
+192,B0136,20260307,21.36,16,16.15,341.76,258.4,83.36,24.39,GBP,Follow You Home,Horror,In stock,1,2026-03-07,2026,3,1,March,Saturday,2026-03
+193,B0135,20260219,29.0,19,17.52,551.0,332.88,218.12,39.59,GBP,First Steps for New Christians (Print Edition),Default,In stock,1,2026-02-19,2026,2,1,February,Thursday,2026-02
+194,B0133,20250905,53.53,19,33.45,1017.07,635.55,381.52,37.51,GBP,Finders Keepers (Bill Hodges Trilogy #2),Fiction,In stock,5,2025-09-05,2025,9,3,September,Friday,2025-09
+195,B0129,20261018,41.62,2,31.59,83.24,63.18,20.06,24.1,GBP,"Fables, Vol. 1: Legends in Exile (Fables #1)",Sequential Art,In stock,4,2026-10-18,2026,10,4,October,Sunday,2026-10
+196,B0124,20250301,54.59,6,36.67,327.54,220.02,107.52,32.83,GBP,Eureka Trivia 6.0,Default,In stock,4,2025-03-01,2025,3,1,March,Saturday,2025-03
+197,B0115,20250822,34.95,15,25.19,524.25,377.85,146.4,27.93,GBP,Drive: The Surprising Truth About What Motivates Us,Default,In stock,4,2025-08-22,2025,8,3,August,Friday,2025-08
+198,B0113,20250322,37.72,12,25.87,452.64,310.44,142.2,31.42,GBP,Done Rubbed Out (Reightman & Bailey #1),Default,In stock,5,2025-03-22,2025,3,1,March,Saturday,2025-03
+199,B0109,20250820,35.61,2,24.94,71.22,49.88,21.34,29.96,GBP,Doing It Over (Most Likely To #1),Romance,In stock,3,2025-08-20,2025,8,3,August,Wednesday,2025-08
+200,B0104,20261019,42.16,2,26.09,84.32,52.18,32.14,38.12,GBP,"Deliciously Ella Every Day: Quick and Easy Recipes for Gluten-Free Snacks, Packed Lunches, and Simple Meals",Food and Drink,In stock,3,2026-10-19,2026,10,4,October,Monday,2026-10
+201,B0101,20250908,19.19,11,11.62,211.09,127.82,83.27,39.45,GBP,Dark Notes,Erotica,In stock,5,2025-09-08,2025,9,3,September,Monday,2025-09
+202,B0100,20260913,19.43,13,12.13,252.59,157.69,94.9,37.57,GBP,"Daring Greatly: How the Courage to Be Vulnerable Transforms the Way We Live, Love, Parent, and Lead",Nonfiction,In stock,3,2026-09-13,2026,9,3,September,Sunday,2026-09
+203,B0090,20251205,49.46,4,28.97,197.84,115.88,81.96,41.43,GBP,Close to You,Christian Fiction,In stock,4,2025-12-05,2025,12,4,December,Friday,2025-12
+204,B0083,20260423,37.8,4,28.39,151.2,113.56,37.64,24.89,GBP,Chasing Heaven: What Dying Taught Me About Living,Spirituality,In stock,2,2026-04-23,2026,4,2,April,Thursday,2026-04
+205,B0063,20251109,30.8,3,18.95,92.4,56.85,35.55,38.47,GBP,Big Magic: Creative Living Beyond Fear,Nonfiction,In stock,3,2025-11-09,2025,11,4,November,Sunday,2025-11
+206,B0059,20250701,27.43,12,18.63,329.16,223.56,105.6,32.08,GBP,Becoming Wise: An Inquiry into the Mystery and Art of Living,Nonfiction,In stock,2,2025-07-01,2025,7,3,July,Tuesday,2025-07
+207,B0058,20260606,11.11,1,8.13,11.11,8.13,2.98,26.82,GBP,Beauty Restored (Riley Family Legacy Novellas #3),Default,In stock,2,2026-06-06,2026,6,2,June,Saturday,2026-06
+208,B0057,20261024,36.5,12,26.66,438.0,319.92,118.08,26.96,GBP,Batman: The Long Halloween (Batman),Sequential Art,In stock,2,2026-10-24,2026,10,4,October,Saturday,2026-10
+209,B0056,20250629,15.38,10,10.01,153.8,100.1,53.7,34.92,GBP,Batman: The Dark Knight Returns (Batman),Sequential Art,In stock,5,2025-06-29,2025,6,2,June,Sunday,2025-06
+210,B0051,20260616,15.48,10,10.21,154.8,102.1,52.7,34.04,GBP,Ayumi's Violin,Default,In stock,2,2026-06-16,2026,6,2,June,Tuesday,2026-06
+211,B0045,20250628,46.82,14,36.46,655.48,510.44,145.04,22.13,GBP,Anonymous,Default,In stock,4,2025-06-28,2025,6,2,June,Saturday,2025-06
+212,B0042,20260505,18.46,11,13.02,203.06,143.22,59.84,29.47,GBP,Amy Meets the Saints and Sages,Default,In stock,3,2026-05-05,2026,5,2,May,Tuesday,2026-05
+213,B0041,20260623,36.58,15,26.97,548.7,404.55,144.15,26.27,GBP,Amid the Chaos,Cultural,In stock,1,2026-06-23,2026,6,2,June,Tuesday,2026-06
+214,B0039,20251103,50.54,16,38.29,808.64,612.64,196.0,24.24,GBP,Amatus,Default,In stock,5,2025-11-03,2025,11,4,November,Monday,2025-11
+215,B0035,20260519,12.51,19,9.15,237.69,173.85,63.84,26.86,GBP,Agnostic: A Spirited Manifesto,Nonfiction,In stock,5,2026-05-19,2026,5,2,May,Tuesday,2026-05
+216,B0498,20250705,24.7,16,14.64,395.2,234.24,160.96,40.73,GBP,Zealot: The Life and Times of Jesus of Nazareth,History,In stock,3,2025-07-05,2025,7,3,July,Saturday,2025-07
+217,B0494,20250224,43.61,11,29.62,479.71,325.82,153.89,32.08,GBP,You (You #1),Thriller,In stock,5,2025-02-24,2025,2,1,February,Monday,2025-02
+218,B0492,20250307,37.34,10,21.41,373.4,214.1,159.3,42.66,GBP,"Wonder Woman: Earth One, Volume One (Wonder Woman: Earth One #1)",Sequential Art,In stock,4,2025-03-07,2025,3,1,March,Friday,2025-03
+219,B0486,20251102,14.36,5,10.05,71.8,50.25,21.55,30.01,GBP,Wild Swans,Young Adult,In stock,2,2025-11-02,2025,11,4,November,Sunday,2025-11
+220,B0485,20260909,52.65,12,40.53,631.8,486.36,145.44,23.02,GBP,Why the Right Went Wrong: Conservatism--From Goldwater to the Tea Party and Beyond,Politics,In stock,4,2026-09-09,2026,9,3,September,Wednesday,2026-09
+221,B0483,20250329,38.2,3,25.51,114.6,76.53,38.07,33.22,GBP,Whole Lotta Creativity Going On: 60 Fun and Unusual Exercises to Awaken and Strengthen Your Creativity,Nonfiction,In stock,4,2025-03-29,2025,3,1,March,Saturday,2025-03
+222,B0480,20251108,19.6,19,12.73,372.4,241.87,130.53,35.05,GBP,What's It Like in Space?: Stories from Astronauts Who've Been There,Nonfiction,In stock,2,2025-11-08,2025,11,4,November,Saturday,2025-11
+223,B0477,20260426,53.9,17,30.09,916.3,511.53,404.77,44.17,GBP,"We Are Robin, Vol. 1: The Vigilante Business (We Are Robin #1)",Sequential Art,In stock,1,2026-04-26,2026,4,2,April,Sunday,2026-04
+224,B0475,20250519,12.96,3,9.99,38.88,29.97,8.91,22.92,GBP,Walt Disney's Alice in Wonderland,Childrens,In stock,5,2025-05-19,2025,5,2,May,Monday,2025-05
+225,B0472,20260508,37.1,16,21.28,593.6,340.48,253.12,42.64,GBP,V for Vendetta (V for Vendetta Complete),Default,In stock,4,2026-05-08,2026,5,2,May,Friday,2026-05
+226,B0470,20250728,46.31,3,25.91,138.93,77.73,61.2,44.05,GBP,Until Friday Night (The Field Party #1),Young Adult,In stock,2,2025-07-28,2025,7,3,July,Monday,2025-07
+227,B0463,20260707,45.95,15,27.87,689.25,418.05,271.2,39.35,GBP,"Unbroken: A World War II Story of Survival, Resilience, and Redemption",Default,In stock,2,2026-07-07,2026,7,3,July,Tuesday,2026-07
+228,B0461,20260131,22.08,2,12.48,44.16,24.96,19.2,43.48,GBP,Twenty Yawns,Childrens,In stock,2,2026-01-31,2026,1,1,January,Saturday,2026-01
+229,B0452,20260109,25.38,10,16.62,253.8,166.2,87.6,34.52,GBP,Through the Woods,Sequential Art,In stock,2,2026-01-09,2026,1,1,January,Friday,2026-01
+230,B0448,20250501,27.12,14,18.14,379.68,253.96,125.72,33.11,GBP,This Is Where It Ends,Young Adult,In stock,2,2025-05-01,2025,5,2,May,Thursday,2025-05
+231,B0445,20251113,43.04,15,26.77,645.6,401.55,244.05,37.8,GBP,The Year of Magical Thinking,Nonfiction,In stock,2,2025-11-13,2025,11,4,November,Thursday,2025-11
+232,B0443,20260809,56.8,9,31.91,511.2,287.19,224.01,43.82,GBP,The Wright Brothers,Default,In stock,4,2026-08-09,2026,8,3,August,Sunday,2026-08
+233,B0441,20250114,25.91,19,14.92,492.29,283.48,208.81,42.42,GBP,The White Queen (The Cousins' War #1),Add a comment,In stock,5,2025-01-14,2025,1,1,January,Tuesday,2025-01
+234,B0438,20260603,32.61,16,20.82,521.76,333.12,188.64,36.15,GBP,The Wedding Pact (The O'Malleys #2),Romance,In stock,3,2026-06-03,2026,6,2,June,Wednesday,2026-06
+235,B0433,20251203,27.88,5,15.72,139.4,78.6,60.8,43.62,GBP,The Time Keeper,Fiction,In stock,5,2025-12-03,2025,12,4,December,Wednesday,2025-12
+236,B0430,20260507,52.67,14,37.43,737.38,524.02,213.36,28.93,GBP,The Testament of Mary,Fiction,In stock,4,2026-05-07,2026,5,2,May,Thursday,2026-05
+237,B0428,20260330,46.02,15,27.5,690.3,412.5,277.8,40.24,GBP,The Star-Touched Queen,Fantasy,In stock,5,2026-03-30,2026,3,1,March,Monday,2026-03
+238,B0427,20251023,44.48,7,27.55,311.36,192.85,118.51,38.06,GBP,The Songs of the Gods,Default,In stock,5,2025-10-23,2025,10,4,October,Thursday,2025-10
+239,B0426,20250730,37.4,15,23.96,561.0,359.4,201.6,35.94,GBP,The Song of Achilles,Add a comment,In stock,5,2025-07-30,2025,7,3,July,Wednesday,2025-07
+240,B0419,20260305,54.04,18,34.9,972.72,628.2,344.52,35.42,GBP,The Rosie Project (Don Tillman #1),Default,In stock,1,2026-03-05,2026,3,1,March,Thursday,2026-03
+241,B0413,20250406,16.88,17,9.29,286.96,157.93,129.03,44.96,GBP,The Power of Habit: Why We Do What We Do in Life and Business,Default,In stock,3,2025-04-06,2025,4,2,April,Sunday,2025-04
+242,B0394,20260203,28.08,16,16.17,449.28,258.72,190.56,42.41,GBP,The Marriage of Opposites,Historical Fiction,In stock,4,2026-02-03,2026,2,1,February,Tuesday,2026-02
+243,B0393,20250306,10.4,13,7.78,135.2,101.14,34.06,25.19,GBP,The Lucifer Effect: Understanding How Good People Turn Evil,Psychology,In stock,1,2025-03-06,2025,3,1,March,Thursday,2025-03
+244,B0390,20260320,44.07,6,24.25,264.42,145.5,118.92,44.97,GBP,The Long Haul (Diary of a Wimpy Kid #9),Humor,In stock,1,2026-03-20,2026,3,1,March,Friday,2026-03
+245,B0389,20260306,23.4,16,15.6,374.4,249.6,124.8,33.33,GBP,The Loney,Horror,In stock,1,2026-03-06,2026,3,1,March,Friday,2026-03
+246,B0387,20250227,17.43,8,11.55,139.44,92.4,47.04,33.73,GBP,The Literature Book (Big Ideas Simply Explained),Nonfiction,In stock,3,2025-02-27,2025,2,1,February,Thursday,2025-02
+247,B0385,20260602,54.21,11,33.97,596.31,373.67,222.64,37.34,GBP,The Last Mile (Amos Decker #2),Mystery,In stock,2,2026-06-02,2026,6,2,June,Tuesday,2026-06
+248,B0381,20251011,40.67,7,26.4,284.69,184.8,99.89,35.09,GBP,The Immortal Life of Henrietta Lacks,Add a comment,In stock,2,2025-10-11,2025,10,4,October,Saturday,2025-10
+249,B0378,20260622,52.26,7,38.13,365.82,266.91,98.91,27.04,GBP,The Hidden Oracle (The Trials of Apollo #1),Fantasy,In stock,2,2026-06-22,2026,6,2,June,Monday,2026-06
+250,B0377,20250129,28.77,4,21.39,115.08,85.56,29.52,25.65,GBP,The Help Yourself Cookbook for Kids: 60 Easy Plant-Based Recipes Kids Can Make to Stay Healthy and Save the Earth,Food and Drink,In stock,3,2025-01-29,2025,1,1,January,Wednesday,2025-01
+251,B0375,20250503,13.82,20,8.43,276.4,168.6,107.8,39.0,GBP,The Guilty (Will Robie #4),Thriller,In stock,2,2025-05-03,2025,5,2,May,Saturday,2025-05
+252,B0365,20251204,25.85,3,16.13,77.55,48.39,29.16,37.6,GBP,The First Hostage (J.B. Collins #2),Fiction,In stock,3,2025-12-04,2025,12,4,December,Thursday,2025-12
+253,B0358,20250509,48.78,2,29.55,97.56,59.1,38.46,39.42,GBP,The Dovekeepers,Add a comment,In stock,1,2025-05-09,2025,5,2,May,Friday,2025-05
+254,B0353,20250814,35.35,19,23.34,671.65,443.46,228.19,33.97,GBP,The Darkest Lie,Young Adult,In stock,5,2025-08-14,2025,8,3,August,Thursday,2025-08
+255,B0343,20260328,44.73,12,31.63,536.76,379.56,157.2,29.29,GBP,The Bane Chronicles (The Bane Chronicles #1-11),Fantasy,In stock,4,2026-03-28,2026,3,1,March,Saturday,2026-03
+256,B0342,20250409,15.77,9,9.5,141.93,85.5,56.43,39.76,GBP,The Bad-Ass Librarians of Timbuktu: And Their Race to Save the World’s Most Precious Manuscripts,Nonfiction,In stock,1,2025-04-09,2025,4,2,April,Wednesday,2025-04
+257,B0332,20260408,39.24,15,24.57,588.6,368.55,220.05,37.39,GBP,The 14th Colony (Cotton Malone #11),Thriller,In stock,1,2026-04-08,2026,4,2,April,Wednesday,2026-04
+258,B0330,20250312,13.92,8,10.63,111.36,85.04,26.32,23.64,GBP,That Darkness (Gardiner and Renner #1),Mystery,In stock,1,2025-03-12,2025,3,1,March,Wednesday,2025-03
+259,B0329,20250430,10.69,3,6.0,32.07,18.0,14.07,43.87,GBP,Tastes Like Fear (DI Marnie Rome #3),Mystery,In stock,1,2025-04-30,2025,4,2,April,Wednesday,2025-04
+260,B0328,20260206,45.21,15,29.66,678.15,444.9,233.25,34.4,GBP,Take Me with You,Fiction,In stock,3,2026-02-06,2026,2,1,February,Friday,2026-02
+261,B0326,20260626,45.58,4,32.53,182.32,130.12,52.2,28.63,GBP,Swell: A Year of Waves,Nonfiction,In stock,1,2026-06-26,2026,6,2,June,Friday,2026-06
+262,B0324,20250427,11.89,12,6.95,142.68,83.4,59.28,41.55,GBP,Superman Vol. 1: Before Truth (Superman by Gene Luen Yang #1),Sequential Art,In stock,5,2025-04-27,2025,4,2,April,Sunday,2025-04
+263,B0322,20250724,26.41,19,14.81,501.79,281.39,220.4,43.92,GBP,Still Life with Bread Crumbs,Fiction,In stock,3,2025-07-24,2025,7,3,July,Thursday,2025-07
+264,B0321,20260924,39.5,19,22.98,750.5,436.62,313.88,41.82,GBP,Steve Jobs,Default,In stock,5,2026-09-24,2026,9,3,September,Thursday,2026-09
+265,B0314,20261107,44.74,8,34.06,357.92,272.48,85.44,23.87,GBP,Sorting the Beef from the Bull: The Science of Food Fraud Forensics,Science,In stock,4,2026-11-07,2026,11,4,November,Saturday,2026-11
+266,B0311,20260201,52.79,16,29.15,844.64,466.4,378.24,44.78,GBP,Someone Like You (The Harrisons #2),Contemporary,In stock,5,2026-02-01,2026,2,1,February,Sunday,2026-02
+267,B0308,20251102,35.43,13,21.02,460.59,273.26,187.33,40.67,GBP,"So Cute It Hurts!!, Vol. 6 (So Cute It Hurts!! #6)",Sequential Art,In stock,4,2025-11-02,2025,11,4,November,Sunday,2025-11
+268,B0302,20250825,55.84,10,31.11,558.4,311.1,247.3,44.29,GBP,Shtum,Fiction,In stock,4,2025-08-25,2025,8,3,August,Monday,2025-08
+269,B0294,20260223,48.87,3,28.12,146.61,84.36,62.25,42.46,GBP,See America: A Celebration of Our National Parks & Treasured Sites,Travel,In stock,3,2026-02-23,2026,2,1,February,Monday,2026-02
+270,B0287,20260208,46.78,8,32.4,374.24,259.2,115.04,30.74,GBP,salt.,Poetry,In stock,4,2026-02-08,2026,2,1,February,Sunday,2026-02
+271,B0281,20250721,47.82,14,28.96,669.48,405.44,264.04,39.44,GBP,Robin War,Sequential Art,In stock,3,2025-07-21,2025,7,3,July,Monday,2025-07
+272,B0276,20250116,25.48,20,17.35,509.6,347.0,162.6,31.91,GBP,"Red Hood/Arsenal, Vol. 1: Open for Business (Red Hood/Arsenal #1)",Sequential Art,In stock,2,2025-01-16,2025,1,1,January,Thursday,2025-01
+273,B0272,20250414,23.57,1,16.16,23.57,16.16,7.41,31.44,GBP,Rain Fish,Childrens,In stock,3,2025-04-14,2025,4,2,April,Monday,2025-04
+274,B0270,20261017,50.89,15,37.93,763.35,568.95,194.4,25.47,GBP,"Quarter Life Poetry: Poems for the Young, Broke and Hangry",Poetry,In stock,5,2026-10-17,2026,10,4,October,Saturday,2026-10
+275,B0257,20251013,10.56,17,5.82,179.52,98.94,80.58,44.89,GBP,Pet Sematary,Horror,In stock,3,2025-10-13,2025,10,4,October,Monday,2025-10
+276,B0254,20251126,52.15,20,38.92,1043.0,778.4,264.6,25.37,GBP,"Overload: How to Unplug, Unwind, and Unleash Yourself from the Pressure of Stress",Self Help,In stock,3,2025-11-26,2025,11,4,November,Wednesday,2025-11
+277,B0247,20251116,18.28,9,12.66,164.52,113.94,50.58,30.74,GBP,Once Was a Time,Childrens,In stock,2,2025-11-16,2025,11,4,November,Sunday,2025-11
+278,B0244,20260619,11.83,3,6.95,35.49,20.85,14.64,41.25,GBP,Old School (Diary of a Wimpy Kid #10),Humor,In stock,5,2026-06-19,2026,6,2,June,Friday,2026-06
+279,B0240,20250214,21.95,6,15.97,131.7,95.82,35.88,27.24,GBP,No Dream Is Too High: Life Lessons From a Man Who Walked on the Moon,Nonfiction,In stock,2,2025-02-14,2025,2,1,February,Friday,2025-02
+280,B0237,20250226,38.39,18,28.67,691.02,516.06,174.96,25.32,GBP,"Naruto (3-in-1 Edition), Vol. 14: Includes Vols. 40, 41 & 42 (Naruto: Omnibus #14)",Sequential Art,In stock,2,2025-02-26,2025,2,1,February,Wednesday,2025-02
+281,B0233,20250708,41.56,18,25.29,748.08,455.22,292.86,39.15,GBP,My Name Is Lucy Barton,Fiction,In stock,1,2025-07-08,2025,7,3,July,Tuesday,2025-07
+282,B0232,20251129,24.48,13,18.64,318.24,242.32,75.92,23.86,GBP,My Mrs. Brown,Fiction,In stock,3,2025-11-29,2025,11,4,November,Saturday,2025-11
+283,B0229,20260404,40.36,3,26.42,121.08,79.26,41.82,34.54,GBP,My Kind of Crazy,Young Adult,In stock,1,2026-04-04,2026,4,2,April,Saturday,2026-04
+284,B0226,20251202,28.9,3,19.91,86.7,59.73,26.97,31.11,GBP,Mr. Mercedes (Bill Hodges Trilogy #1),Fiction,In stock,1,2025-12-02,2025,12,4,December,Tuesday,2025-12
+285,B0222,20251029,37.61,10,29.2,376.1,292.0,84.1,22.36,GBP,More Than Music (Chasing the Dream #1),Add a comment,In stock,2,2025-10-29,2025,10,4,October,Wednesday,2025-10
+286,B0212,20261003,38.85,12,24.6,466.2,295.2,171.0,36.68,GBP,Made to Stick: Why Some Ideas Survive and Others Die,Business,In stock,5,2026-10-03,2026,10,4,October,Saturday,2026-10
+287,B0207,20250420,53.95,1,39.76,53.95,39.76,14.19,26.3,GBP,Luis Paints the World,Childrens,In stock,3,2025-04-20,2025,4,2,April,Sunday,2025-04
+288,B0206,20260126,49.83,14,31.06,697.62,434.84,262.78,37.67,GBP,Luckiest Girl Alive,Default,In stock,3,2026-01-26,2026,1,1,January,Monday,2026-01
+289,B0205,20260106,51.51,11,37.8,566.61,415.8,150.81,26.62,GBP,Lowriders to the Center of the Earth (Lowriders in Space #2),Sequential Art,In stock,2,2026-01-06,2026,1,1,January,Tuesday,2026-01
+290,B0202,20251120,18.03,1,12.41,18.03,12.41,5.62,31.17,GBP,Love Is a Mix Tape (Music #1),Music,In stock,1,2025-11-20,2025,11,4,November,Thursday,2025-11
+291,B0200,20260706,29.14,2,17.48,58.28,34.96,23.32,40.01,GBP,Looking for Lovely: Collecting the Moments that Matter,Nonfiction,In stock,5,2026-07-06,2026,7,3,July,Monday,2026-07
+292,B0199,20250702,46.91,10,30.27,469.1,302.7,166.4,35.47,GBP,"Living Leadership by Insight: A Good Leader Achieves, a Great Leader Builds Monuments",Default,In stock,4,2025-07-02,2025,7,3,July,Wednesday,2025-07
+293,B0192,20261014,26.79,15,16.69,401.85,250.35,151.5,37.7,GBP,Let It Out: A Journey Through Journaling,Nonfiction,In stock,5,2026-10-14,2026,10,4,October,Wednesday,2026-10
+294,B0187,20250815,16.28,17,9.25,276.76,157.25,119.51,43.18,GBP,Lady Midnight (The Dark Artifices #1),Default,In stock,5,2025-08-15,2025,8,3,August,Friday,2025-08
+295,B0178,20260108,19.55,9,10.89,175.95,98.01,77.94,44.3,GBP,"It's All Easy: Healthy, Delicious Weeknight Meals in under 30 Minutes",Food and Drink,In stock,1,2026-01-08,2026,1,1,January,Thursday,2026-01
+296,B0176,20251222,29.65,6,18.67,177.9,112.02,65.88,37.03,GBP,Island of Dragons (Unwanteds #7),Fantasy,In stock,1,2025-12-22,2025,12,4,December,Monday,2025-12
+297,B0168,20260804,25.98,20,14.4,519.6,288.0,231.6,44.57,GBP,I Know What I'm Doing -- and Other Lies I Tell Myself: Dispatches from a Life Under Construction,Humor,In stock,4,2026-08-04,2026,8,3,August,Tuesday,2026-08
+298,B0165,20251027,10.6,10,6.23,106.0,62.3,43.7,41.23,GBP,I Am Pilgrim (Pilgrim #1),Fiction,In stock,4,2025-10-27,2025,10,4,October,Monday,2025-10
+299,B0162,20250714,14.75,7,10.57,103.25,73.99,29.26,28.34,GBP,"Hyperbole and a Half: Unfortunate Situations, Flawed Coping Mechanisms, Mayhem, and Other Things That Happened",Humor,In stock,5,2025-07-14,2025,7,3,July,Monday,2025-07
+300,B0161,20250115,47.02,9,33.52,423.18,301.68,121.5,28.71,GBP,"Hush, Hush (Hush, Hush #1)",Default,In stock,3,2025-01-15,2025,1,1,January,Wednesday,2025-01
+301,B0155,20250906,28.82,1,20.75,28.82,20.75,8.07,28.0,GBP,Hold Your Breath (Search and Rescue #1),Romance,In stock,1,2025-09-06,2025,9,3,September,Saturday,2025-09
+302,B0150,20260719,58.79,7,36.62,411.53,256.34,155.19,37.71,GBP,Hamilton: The Revolution,Nonfiction,In stock,3,2026-07-19,2026,7,3,July,Sunday,2026-07
+303,B0147,20250107,10.23,11,7.72,112.53,84.92,27.61,24.54,GBP,Greek Mythic History,Default,In stock,5,2025-01-07,2025,1,1,January,Tuesday,2025-01
+304,B0146,20260905,30.03,19,20.62,570.57,391.78,178.79,31.34,GBP,God: The Most Unpleasant Character in All Fiction,Religion,In stock,5,2026-09-05,2026,9,3,September,Saturday,2026-09
+305,B0145,20260106,45.84,15,26.54,687.6,398.1,289.5,42.1,GBP,Glory over Everything: Beyond The Kitchen House,Historical Fiction,In stock,3,2026-01-06,2026,1,1,January,Tuesday,2026-01
+306,B0131,20250406,49.05,16,28.6,784.8,457.6,327.2,41.69,GBP,Feathers: Displays of Brilliant Plumage,Art,In stock,3,2025-04-06,2025,4,2,April,Sunday,2025-04
+307,B0130,20250726,15.06,11,10.68,165.66,117.48,48.18,29.08,GBP,"Far & Away: Places on the Brink of Change: Seven Continents, Twenty-Five Years",Nonfiction,In stock,4,2025-07-26,2025,7,3,July,Saturday,2025-07
+308,B0125,20260114,46.47,3,27.41,139.41,82.23,57.18,41.02,GBP,Every Last Word,Default,In stock,3,2026-01-14,2026,1,1,January,Wednesday,2026-01
+309,B0121,20250804,27.09,8,18.06,216.72,144.48,72.24,33.33,GBP,Eligible (The Austen Project #4),Fiction,In stock,3,2025-08-04,2025,8,3,August,Monday,2025-08
+310,B0119,20250316,57.62,20,44.83,1152.4,896.6,255.8,22.2,GBP,El Deafo,Sequential Art,In stock,5,2025-03-16,2025,3,1,March,Sunday,2025-03
+311,B0118,20260331,14.39,1,7.93,14.39,7.93,6.46,44.89,GBP,Eight Hundred Grapes,Fiction,In stock,4,2026-03-31,2026,3,1,March,Tuesday,2026-03
+312,B0117,20260405,51.75,18,28.66,931.5,515.88,415.62,44.62,GBP,"Eaternity: More than 150 Deliciously Easy Vegan Recipes for a Long, Healthy, Satisfied, Joyful Life",Nonfiction,In stock,5,2026-04-05,2026,4,2,April,Sunday,2026-04
+313,B0116,20250323,54.07,14,42.09,756.98,589.26,167.72,22.16,GBP,"Eat Fat, Get Thin",Health,In stock,2,2025-03-23,2025,3,1,March,Sunday,2025-03
+314,B0112,20250712,55.35,6,37.89,332.1,227.34,104.76,31.54,GBP,Don't Get Caught,Young Adult,In stock,1,2025-07-12,2025,7,3,July,Saturday,2025-07
+315,B0108,20250616,40.12,16,23.24,641.92,371.84,270.08,42.07,GBP,Doctor Sleep (The Shining #2),Horror,In stock,2,2025-06-16,2025,6,2,June,Monday,2025-06
+316,B0105,20260327,37.51,17,28.37,637.67,482.29,155.38,24.37,GBP,Demigods & Magicians: Percy and Annabeth Meet the Kanes (Percy Jackson & Kane Chronicles Crossover #1-3),Fantasy,In stock,5,2026-03-27,2026,3,1,March,Friday,2026-03
+317,B0102,20260514,11.21,1,8.44,11.21,8.44,2.77,24.71,GBP,Dear Mr. Knightley,Fiction,In stock,5,2026-05-14,2026,5,2,May,Thursday,2026-05
+318,B0097,20260512,36.58,3,24.63,109.74,73.89,35.85,32.67,GBP,Daily Fantasy Sports,Default,In stock,1,2026-05-12,2026,5,2,May,Tuesday,2026-05
+319,B0095,20261004,47.72,14,33.07,668.08,462.98,205.1,30.7,GBP,Crazy Love: Overwhelmed by a Relentless God,Christian,In stock,2,2026-10-04,2026,10,4,October,Sunday,2026-10
+320,B0093,20260609,25.01,20,15.33,500.2,306.6,193.6,38.7,GBP,Cometh the Hour (The Clifton Chronicles #6),Fiction,In stock,3,2026-06-09,2026,6,2,June,Tuesday,2026-06
+321,B0091,20250808,22.13,1,12.43,22.13,12.43,9.7,43.83,GBP,Code Name Verity (Code Name Verity #1),Add a comment,In stock,4,2025-08-08,2025,8,3,August,Friday,2025-08
+322,B0089,20250315,44.14,14,30.31,617.96,424.34,193.62,31.33,GBP,Clockwork Angel (The Infernal Devices #1),Default,In stock,1,2025-03-15,2025,3,1,March,Saturday,2025-03
+323,B0088,20260224,56.02,3,34.61,168.06,103.83,64.23,38.22,GBP,City of Glass (The Mortal Instruments #3),Fantasy,In stock,4,2026-02-24,2026,2,1,February,Tuesday,2026-02
+324,B0087,20260918,11.23,14,7.89,157.22,110.46,46.76,29.74,GBP,City of Fallen Angels (The Mortal Instruments #4),Default,In stock,4,2026-09-18,2026,9,3,September,Friday,2026-09
+325,B0086,20261029,43.28,13,32.13,562.64,417.69,144.95,25.76,GBP,City of Bones (The Mortal Instruments #1),Default,In stock,1,2026-10-29,2026,10,4,October,Thursday,2026-10
+326,B0085,20250607,47.27,2,26.2,94.54,52.4,42.14,44.57,GBP,City of Ashes (The Mortal Instruments #2),Default,In stock,1,2025-06-07,2025,6,2,June,Saturday,2025-06
+327,B0081,20250611,20.29,14,13.94,284.06,195.16,88.9,31.3,GBP,Cell,Add a comment,In stock,4,2025-06-11,2025,6,2,June,Wednesday,2025-06
+328,B0080,20250126,50.83,18,30.66,914.94,551.88,363.06,39.68,GBP,Catching Jordan (Hundred Oaks),Young Adult,In stock,3,2025-01-26,2025,1,1,January,Sunday,2025-01
+329,B0079,20250407,31.85,18,23.92,573.3,430.56,142.74,24.9,GBP,"Carry On, Warrior: Thoughts on Life Unarmed",Default,In stock,3,2025-04-07,2025,4,2,April,Monday,2025-04
+330,B0078,20260114,46.23,1,28.12,46.23,28.12,18.11,39.17,GBP,Carrie,Default,In stock,2,2026-01-14,2026,1,1,January,Wednesday,2026-01
+331,B0074,20260109,37.8,5,26.1,189.0,130.5,58.5,30.95,GBP,Buying In: The Secret Dialogue Between What We Buy and Who We Are,Nonfiction,In stock,4,2026-01-09,2026,1,1,January,Friday,2026-01
+332,B0070,20250911,49.32,5,33.41,246.6,167.05,79.55,32.26,GBP,Brain on Fire: My Month of Madness,Nonfiction,In stock,5,2025-09-11,2025,9,3,September,Thursday,2025-09
+333,B0055,20250731,32.01,10,20.52,320.1,205.2,114.9,35.9,GBP,Batman: Europa,Sequential Art,In stock,2,2025-07-31,2025,7,3,July,Thursday,2025-07
+334,B0054,20260721,28.01,3,19.77,84.03,59.31,24.72,29.42,GBP,Barefoot Contessa Back to Basics,Food and Drink,In stock,1,2026-07-21,2026,7,3,July,Tuesday,2026-07
+335,B0053,20251111,50.62,18,36.29,911.16,653.22,257.94,28.31,GBP,Barefoot Contessa at Home: Everyday Recipes You'll Make Over and Over Again,Food and Drink,In stock,5,2025-11-11,2025,11,4,November,Tuesday,2025-11
+336,B0052,20260707,17.03,16,11.59,272.48,185.44,87.04,31.94,GBP,Balloon Animals,Fiction,In stock,3,2026-07-07,2026,7,3,July,Tuesday,2026-07
+337,B0049,20261020,48.8,17,35.35,829.6,600.95,228.65,27.56,GBP,Art Ops Vol. 1,Sequential Art,In stock,3,2026-10-20,2026,10,4,October,Tuesday,2026-10
+338,B0047,20250805,58.14,4,45.13,232.56,180.52,52.04,22.38,GBP,Aristotle and Dante Discover the Secrets of the Universe (Aristotle and Dante Discover the Secrets of the Universe #1),Young Adult,In stock,4,2025-08-05,2025,8,3,August,Tuesday,2025-08
+339,B0044,20250519,34.2,1,22.11,34.2,22.11,12.09,35.35,GBP,Angels Walking (Angels Walking #1),Add a comment,In stock,2,2025-05-19,2025,5,2,May,Monday,2025-05
+340,B0043,20261013,51.48,19,34.41,978.12,653.79,324.33,33.16,GBP,Angels & Demons (Robert Langdon #1),Default,In stock,3,2026-10-13,2026,10,4,October,Tuesday,2026-10
+341,B0038,20260310,29.87,6,16.51,179.22,99.06,80.16,44.73,GBP,All the Light We Cannot See,Historical,In stock,5,2026-03-10,2026,3,1,March,Tuesday,2026-03
+342,B0034,20250718,10.9,14,7.99,152.6,111.86,40.74,26.7,GBP,"Adulthood Is a Myth: A ""Sarah's Scribbles"" Collection",Sequential Art,In stock,2,2025-07-18,2025,7,3,July,Friday,2025-07
+343,B0032,20260301,56.37,19,37.75,1071.03,717.25,353.78,33.03,GBP,Abstract City,Nonfiction,In stock,5,2026-03-01,2026,3,1,March,Sunday,2026-03
+344,B0030,20251218,48.35,1,31.13,48.35,31.13,17.22,35.62,GBP,A Time of Torment (Charlie Parker #14),Mystery,In stock,5,2025-12-18,2025,12,4,December,Thursday,2025-12
+345,B0029,20260911,16.73,1,9.56,16.73,9.56,7.17,42.86,GBP,A Study in Scarlet (Sherlock Holmes #1),Mystery,In stock,2,2026-09-11,2026,9,3,September,Friday,2026-09
+346,B0027,20250624,56.48,1,42.62,56.48,42.62,13.86,24.54,GBP,"A Series of Catastrophes and Miracles: A True Story of Love, Science, and Cancer",Add a comment,In stock,2,2025-06-24,2025,6,2,June,Tuesday,2025-06
+347,B0025,20261109,40.79,4,26.14,163.16,104.56,58.6,35.92,GBP,A People's History of the United States,Add a comment,In stock,2,2026-11-09,2026,11,4,November,Monday,2026-11
+348,B0020,20261002,39.72,2,28.08,79.44,56.16,23.28,29.31,GBP,A Man Called Ove,Fiction,In stock,1,2026-10-02,2026,10,4,October,Friday,2026-10
+349,B0013,20250504,14.58,17,8.52,247.86,144.84,103.02,41.56,GBP,A Distant Mirror: The Calamitous 14th Century,History,In stock,3,2025-05-04,2025,5,2,May,Sunday,2025-05
+350,B0011,20250423,55.51,13,42.81,721.63,556.53,165.1,22.88,GBP,A Brush of Wings (Angels Walking #3),Add a comment,In stock,1,2025-04-23,2025,4,2,April,Wednesday,2025-04
+351,B0008,20251231,21.8,20,12.88,436.0,257.6,178.4,40.92,GBP,1491: New Revelations of the Americas Before Columbus,History,In stock,3,2025-12-31,2025,12,4,December,Wednesday,2025-12
+352,B0432,20250131,13.33,17,7.94,226.61,134.98,91.63,40.44,GBP,"The Three Searches, Meaning, and the Story",Default,In stock,3,2025-01-31,2025,1,1,January,Friday,2025-01
+353,B0291,20250724,38.73,20,28.95,774.6,579.0,195.6,25.25,GBP,Searching for Meaning in Gailana,Fantasy,In stock,1,2025-07-24,2025,7,3,July,Thursday,2025-07
+354,B0284,20251025,37.86,5,28.77,189.3,143.85,45.45,24.01,GBP,Rook,Add a comment,In stock,4,2025-10-25,2025,10,4,October,Saturday,2025-10
+355,B0230,20261025,11.53,6,6.9,69.18,41.4,27.78,40.16,GBP,My Kitchen Year: 136 Recipes That Saved My Life,Food and Drink,In stock,2,2026-10-25,2026,10,4,October,Sunday,2026-10
+356,B0007,20261109,27.06,17,17.81,460.02,302.77,157.25,34.18,GBP,13 Hours: The Inside Account of What Really Happened In Benghazi,Nonfiction,In stock,1,2026-11-09,2026,11,4,November,Monday,2026-11
+357,B0488,20250414,13.86,5,9.96,69.3,49.8,19.5,28.14,GBP,Will You Won't You Want Me?,Womens Fiction,In stock,3,2025-04-14,2025,4,2,April,Monday,2025-04
+358,B0454,20260902,37.55,2,28.24,75.1,56.48,18.62,24.79,GBP,Tipping Point for Planet Earth: How Close Are We to the Edge?,Science,In stock,1,2026-09-02,2026,9,3,September,Wednesday,2026-09
+359,B0428,20250304,32.3,14,20.58,452.2,288.12,164.08,36.28,GBP,The Star-Touched Queen,Fantasy,In stock,5,2025-03-04,2025,3,1,March,Tuesday,2025-03
+360,B0424,20260527,46.29,17,30.96,786.93,526.32,260.61,33.12,GBP,The Silent Sister (Riley MacPherson #1),Fiction,In stock,5,2026-05-27,2026,5,2,May,Wednesday,2026-05
+361,B0398,20260801,26.2,20,18.88,524.0,377.6,146.4,27.94,GBP,The Midnight Watch: A Novel of the Titanic and the Californian,Add a comment,In stock,1,2026-08-01,2026,8,3,August,Saturday,2026-08
+362,B0388,20260901,33.26,19,23.89,631.94,453.91,178.03,28.17,GBP,The Lonely City: Adventures in the Art of Being Alone,Nonfiction,In stock,2,2026-09-01,2026,9,3,September,Tuesday,2026-09
+363,B0373,20250602,59.15,3,43.18,177.45,129.54,47.91,27.0,GBP,The Gray Rhino: How to Recognize and Act on the Obvious Dangers We Ignore,Add a comment,In stock,4,2025-06-02,2025,6,2,June,Monday,2025-06
+364,B0372,20260903,39.43,16,26.86,630.88,429.76,201.12,31.88,GBP,The Golden Condom: And Other Essays on Love Lost and Found,Psychology,In stock,1,2026-09-03,2026,9,3,September,Thursday,2026-09
+365,B0363,20250321,14.44,17,8.29,245.48,140.93,104.55,42.59,GBP,The Epidemic (The Program 0.6),Young Adult,In stock,5,2025-03-21,2025,3,1,March,Friday,2025-03
+366,B0356,20251221,56.54,14,42.85,791.56,599.9,191.66,24.21,GBP,The Dinner Party,Fiction,In stock,2,2025-12-21,2025,12,4,December,Sunday,2025-12
+367,B0355,20251117,59.9,17,44.87,1018.3,762.79,255.51,25.09,GBP,The Diary of a Young Girl,Nonfiction,In stock,3,2025-11-17,2025,11,4,November,Monday,2025-11
+368,B0350,20250804,11.88,17,8.71,201.96,148.07,53.89,26.68,GBP,The Children,Add a comment,In stock,3,2025-08-04,2025,8,3,August,Monday,2025-08
+369,B0319,20250116,48.05,9,27.53,432.45,247.77,184.68,42.71,GBP,Stars Above (The Lunar Chronicles #4.5),Young Adult,In stock,2,2025-01-16,2025,1,1,January,Thursday,2025-01
+370,B0307,20260612,21.21,1,12.66,21.21,12.66,8.55,40.31,GBP,Snatched: How A Drug Queen Went Undercover for the DEA and Was Kidnapped By Colombian Guerillas,Nonfiction,In stock,3,2026-06-12,2026,6,2,June,Friday,2026-06
+371,B0273,20250818,49.67,10,35.81,496.7,358.1,138.6,27.9,GBP,Raspberry Pi Electronics Projects for the Evil Genius,Default,In stock,4,2025-08-18,2025,8,3,August,Monday,2025-08
+372,B0271,20260328,43.14,5,23.96,215.7,119.8,95.9,44.46,GBP,Quench Your Own Thirst: Business Lessons Learned Over a Beer or Two,Business,In stock,1,2026-03-28,2026,3,1,March,Saturday,2026-03
+373,B0269,20251008,36.97,3,28.66,110.91,85.98,24.93,22.48,GBP,Psycho: Sanitarium (Psycho #1.5),Horror,In stock,5,2025-10-08,2025,10,4,October,Wednesday,2025-10
+374,B0261,20250913,26.8,3,17.06,80.4,51.18,29.22,36.34,GBP,Poisonous (Max Revere Novels #3),Mystery,In stock,3,2025-09-13,2025,9,3,September,Saturday,2025-09
+375,B0248,20260829,15.71,14,11.24,219.94,157.36,62.58,28.45,GBP,One with You (Crossfire #5),Add a comment,In stock,4,2026-08-29,2026,8,3,August,Saturday,2026-08
+376,B0241,20250306,54.65,11,41.21,601.15,453.31,147.84,24.59,GBP,No Love Allowed (Dodge Cove #1),Young Adult,In stock,4,2025-03-06,2025,3,1,March,Thursday,2025-03
+377,B0228,20260519,54.36,11,34.83,597.96,383.13,214.83,35.93,GBP,Murder at the 42nd Street Library (Raymond Ambler #1),Mystery,In stock,4,2026-05-19,2026,5,2,May,Tuesday,2026-05
+378,B0223,20260526,35.28,15,21.99,529.2,329.85,199.35,37.67,GBP,Most Wanted,Mystery,In stock,3,2026-05-26,2026,5,2,May,Tuesday,2026-05
+379,B0204,20250917,20.55,11,14.18,226.05,155.98,70.07,31.0,GBP,"Love, Lies and Spies",Historical Fiction,In stock,2,2025-09-17,2025,9,3,September,Wednesday,2025-09
+380,B0159,20250629,58.32,13,39.87,758.16,518.31,239.85,31.64,GBP,How to Speak Golf: An Illustrated Guide to Links Lingo,Default,In stock,5,2025-06-29,2025,6,2,June,Sunday,2025-06
+381,B0153,20250104,11.84,2,7.63,23.68,15.26,8.42,35.56,GBP,Hide Away (Eve Duncan #20),Mystery,In stock,1,2025-01-04,2025,1,1,January,Saturday,2025-01
+382,B0142,20261002,41.46,18,28.54,746.28,513.72,232.56,31.16,GBP,Furiously Happy: A Funny Book About Horrible Things,Nonfiction,In stock,4,2026-10-02,2026,10,4,October,Friday,2026-10
+383,B0127,20261010,20.1,9,15.38,180.9,138.42,42.48,23.48,GBP,Everyday Italian: 125 Simple and Delicious Recipes,Food and Drink,In stock,5,2026-10-10,2026,10,4,October,Saturday,2026-10
+384,B0123,20250614,56.86,4,37.39,227.44,149.56,77.88,34.24,GBP,Equal Is Unfair: America's Misguided Fight Against Income Inequality,Politics,In stock,1,2025-06-14,2025,6,2,June,Saturday,2025-06
+385,B0120,20250122,56.51,17,33.64,960.67,571.88,388.79,40.47,GBP,Eleanor & Park,Default,In stock,5,2025-01-22,2025,1,1,January,Wednesday,2025-01
+386,B0107,20250325,40.83,15,26.0,612.45,390.0,222.45,36.32,GBP,Dirty (Dive Bar #1),Romance,In stock,4,2025-03-25,2025,3,1,March,Tuesday,2025-03
+387,B0077,20250216,48.64,2,31.16,97.28,62.32,34.96,35.94,GBP,Can You Keep a Secret? (Fear Street Relaunch #4),Horror,In stock,1,2025-02-16,2025,2,1,February,Sunday,2025-02
+388,B0067,20260722,59.48,4,34.51,237.92,138.04,99.88,41.98,GBP,Boar Island (Anna Pigeon #19),Mystery,In stock,3,2026-07-22,2026,7,3,July,Wednesday,2026-07
+389,B0024,20260902,39.01,1,22.92,39.01,22.92,16.09,41.25,GBP,A Paris Apartment,Historical Fiction,In stock,4,2026-09-02,2026,9,3,September,Wednesday,2026-09
+390,B0018,20250415,38.77,6,27.43,232.62,164.58,68.04,29.25,GBP,"A la Mode: 120 Recipes in 60 Pairings: Pies, Tarts, Cakes, Crisps, and More Topped with Ice Cream, Gelato, Frozen Custard, and More",Food and Drink,In stock,1,2025-04-15,2025,4,2,April,Tuesday,2025-04
+391,B0458,20260526,48.39,2,30.39,96.78,60.78,36.0,37.2,GBP,Troublemaker: Surviving Hollywood and Scientology,Default,In stock,2,2026-05-26,2026,5,2,May,Tuesday,2026-05
+392,B0442,20250503,27.26,15,20.98,408.9,314.7,94.2,23.04,GBP,The Widow,Mystery,In stock,2,2025-05-03,2025,5,2,May,Saturday,2025-05
+393,B0425,20250908,11.68,11,7.08,128.48,77.88,50.6,39.38,GBP,"The Sleep Revolution: Transforming Your Life, One Night at a Time",Nonfiction,In stock,4,2025-09-08,2025,9,3,September,Monday,2025-09
+394,B0382,20260214,59.45,20,34.05,1189.0,681.0,508.0,42.72,GBP,The Improbability of Love,Fiction,In stock,1,2026-02-14,2026,2,1,February,Saturday,2026-02
+395,B0339,20260507,21.0,15,15.19,315.0,227.85,87.15,27.67,GBP,The Art of Startup Fundraising,Business,In stock,3,2026-05-07,2026,5,2,May,Thursday,2026-05
+396,B0327,20260821,53.98,13,40.63,701.74,528.19,173.55,24.73,GBP,Take Me Home Tonight (Rock Star Romance #3),Romance,In stock,3,2026-08-21,2026,8,3,August,Friday,2026-08
+397,B0304,20250131,48.74,11,29.92,536.14,329.12,207.02,38.61,GBP,Sleeping Giants (Themis Files #1),Science Fiction,In stock,1,2025-01-31,2025,1,1,January,Friday,2025-01
+398,B0296,20250515,21.15,2,12.62,42.3,25.24,17.06,40.33,GBP,"Setting the World on Fire: The Brief, Astonishing Life of St. Catherine of Siena",Biography,In stock,2,2025-05-15,2025,5,2,May,Thursday,2025-05
+399,B0258,20250711,13.71,2,8.13,27.42,16.26,11.16,40.7,GBP,Playing with Fire,Mystery,In stock,3,2025-07-11,2025,7,3,July,Friday,2025-07
+400,B0243,20250731,47.67,13,31.94,619.71,415.22,204.49,33.0,GBP,Off the Hook (Fishing for Trouble #1),Romance,In stock,3,2025-07-31,2025,7,3,July,Thursday,2025-07
+401,B0225,20261113,13.34,1,8.77,13.34,8.77,4.57,34.26,GBP,Mothering Sunday,Fiction,In stock,2,2026-11-13,2026,11,4,November,Friday,2026-11
+402,B0224,20260615,16.89,1,10.3,16.89,10.3,6.59,39.02,GBP,"Mother, Can You Not?",Nonfiction,In stock,5,2026-06-15,2026,6,2,June,Monday,2026-06
+403,B0211,20250807,27.18,5,15.23,135.9,76.15,59.75,43.97,GBP,M Train,Autobiography,In stock,1,2025-08-07,2025,8,3,August,Thursday,2025-08
+404,B0196,20261026,17.28,18,11.42,311.04,205.56,105.48,33.91,GBP,Lilac Girls,Historical Fiction,In stock,2,2026-10-26,2026,10,4,October,Monday,2026-10
+405,B0195,20251208,45.14,10,34.79,451.4,347.9,103.5,22.93,GBP,Lies and Other Acts of Love,Fiction,In stock,1,2025-12-08,2025,12,4,December,Monday,2025-12
+406,B0186,20251209,40.85,15,28.6,612.75,429.0,183.75,29.99,GBP,Lab Girl,Autobiography,In stock,1,2025-12-09,2025,12,4,December,Tuesday,2025-12
+407,B0183,20251024,20.46,9,13.58,184.14,122.22,61.92,33.63,GBP,Keep Me Posted,Womens Fiction,In stock,4,2025-10-24,2025,10,4,October,Friday,2025-10
+408,B0177,20250409,56.27,4,32.38,225.08,129.52,95.56,42.46,GBP,It Didn't Start with You: How Inherited Family Trauma Shapes Who We Are and How to End the Cycle,Psychology,In stock,3,2025-04-09,2025,4,2,April,Wednesday,2025-04
+409,B0148,20261001,48.49,8,29.48,387.92,235.84,152.08,39.2,GBP,Grey (Fifty Shades #4),Womens Fiction,In stock,4,2026-10-01,2026,10,4,October,Thursday,2026-10
+410,B0128,20250110,51.34,2,31.72,102.68,63.44,39.24,38.22,GBP,"Exit, Pursued by a Bear",Young Adult,In stock,4,2025-01-10,2025,1,1,January,Friday,2025-01
+411,B0099,20250430,16.34,16,11.86,261.44,189.76,71.68,27.42,GBP,Daredevils,Fiction,In stock,3,2025-04-30,2025,4,2,April,Wednesday,2025-04
+412,B0094,20250606,20.5,4,15.41,82.0,61.64,20.36,24.83,GBP,Cravings: Recipes for What You Want to Eat,Food and Drink,In stock,3,2025-06-06,2025,6,2,June,Friday,2025-06
+413,B0068,20250710,21.59,8,16.35,172.72,130.8,41.92,24.27,GBP,Born for This: How to Find the Work You Were Meant to Do,Business,In stock,5,2025-07-10,2025,7,3,July,Thursday,2025-07
+414,B0046,20250401,21.36,20,16.58,427.2,331.6,95.6,22.38,GBP,Arena,Science Fiction,In stock,4,2025-04-01,2025,4,2,April,Tuesday,2025-04
+415,B0033,20250113,20.88,12,16.2,250.56,194.4,56.16,22.41,GBP,Adultery,Default,In stock,5,2025-01-13,2025,1,1,January,Monday,2025-01
+416,B0021,20260408,19.53,10,15.02,195.3,150.2,45.1,23.09,GBP,A Mother's Reckoning: Living in the Aftermath of Tragedy,Nonfiction,In stock,3,2026-04-08,2026,4,2,April,Wednesday,2026-04
+417,B0016,20261025,14.75,11,8.36,162.25,91.96,70.29,43.32,GBP,A Gentleman's Position (Society of Gentlemen #3),Romance,In stock,5,2026-10-25,2026,10,4,October,Sunday,2026-10
+418,B0006,20250325,48.48,16,28.2,775.68,451.2,324.48,41.83,GBP,11/22/63,Fiction,In stock,3,2025-03-25,2025,3,1,March,Tuesday,2025-03
+419,B0004,20250722,24.57,6,15.23,147.42,91.38,56.04,38.01,GBP,"10% Happier: How I Tamed the Voice in My Head, Reduced Stress Without Losing My Edge, and Found Self-Help That Actually Works",Nonfiction,In stock,2,2025-07-22,2025,7,3,July,Tuesday,2025-07
+420,B0005,20251212,49.71,13,33.66,646.23,437.58,208.65,32.29,GBP,10-Day Green Smoothie Cleanse: Lose Up to 15 Pounds in 10 Days!,Health,In stock,5,2025-12-12,2025,12,4,December,Friday,2025-12
+421,B0491,20260926,48.27,18,27.63,868.86,497.34,371.52,42.76,GBP,Without Shame,Add a comment,In stock,5,2026-09-26,2026,9,3,September,Saturday,2026-09
+422,B0476,20260420,58.05,12,43.22,696.6,518.64,177.96,25.55,GBP,Watchmen,Add a comment,In stock,4,2026-04-20,2026,4,2,April,Monday,2026-04
+423,B0467,20260608,58.87,9,40.73,529.83,366.57,163.26,30.81,GBP,Unlimited Intuition Now,Default,In stock,4,2026-06-08,2026,6,2,June,Monday,2026-06
+424,B0465,20260201,11.82,3,7.98,35.46,23.94,11.52,32.49,GBP,Underlying Notes,Default,In stock,2,2026-02-01,2026,2,1,February,Sunday,2026-02
+425,B0422,20251012,28.03,5,16.48,140.15,82.4,57.75,41.21,GBP,The Shack,Fiction,In stock,1,2025-10-12,2025,10,4,October,Sunday,2025-10
+426,B0408,20250517,44.05,19,26.79,836.95,509.01,327.94,39.18,GBP,The New Brand You: Your New Image Makes the Sale for You,Default,In stock,5,2025-05-17,2025,5,2,May,Saturday,2025-05
+427,B0401,20260814,12.34,11,7.24,135.74,79.64,56.1,41.33,GBP,"The Moosewood Cookbook: Recipes from Moosewood Restaurant, Ithaca, New York",Food and Drink,In stock,4,2026-08-14,2026,8,3,August,Friday,2026-08
+428,B0367,20260704,16.68,7,12.44,116.76,87.08,29.68,25.42,GBP,The Flowers Lied,Default,In stock,2,2026-07-04,2026,7,3,July,Saturday,2026-07
+429,B0364,20250118,55.91,9,38.26,503.19,344.34,158.85,31.57,GBP,"The Fabric of the Cosmos: Space, Time, and the Texture of Reality",Science,In stock,1,2025-01-18,2025,1,1,January,Saturday,2025-01
+430,B0346,20260504,24.57,12,17.67,294.84,212.04,82.8,28.08,GBP,The Book of Mormon,Religion,In stock,3,2026-05-04,2026,5,2,May,Monday,2026-05
+431,B0337,20250227,52.98,11,32.75,582.78,360.25,222.53,38.18,GBP,The Art and Science of Low Carbohydrate Living,Health,In stock,5,2025-02-27,2025,2,1,February,Thursday,2025-02
+432,B0335,20260520,54.4,14,34.57,761.6,483.98,277.62,36.45,GBP,The Alien Club,Young Adult,In stock,1,2026-05-20,2026,5,2,May,Wednesday,2026-05
+433,B0325,20260719,54.81,6,35.25,328.86,211.5,117.36,35.69,GBP,Suzie Snowflake: One beautiful flake (a self-esteem story),Novels,In stock,5,2026-07-19,2026,7,3,July,Sunday,2026-07
+434,B0236,20250331,25.08,13,18.18,326.04,236.34,89.7,27.51,GBP,Nap-a-Roo,Childrens,In stock,1,2025-03-31,2025,3,1,March,Monday,2025-03
+435,B0235,20251024,10.41,9,7.57,93.69,68.13,25.56,27.28,GBP,"NaNo What Now? Finding your editing process, revising your NaNoWriMo book and building a writing career through publishing and beyond",Default,In stock,4,2025-10-24,2025,10,4,October,Friday,2025-10
+436,B0220,20250326,47.44,19,28.35,901.36,538.65,362.71,40.24,GBP,Modern Day Fables,Default,In stock,2,2025-03-26,2025,3,1,March,Wednesday,2025-03
+437,B0171,20260123,20.91,4,16.03,83.64,64.12,19.52,23.34,GBP,If I Gave You God's Phone Number....: Searching for Spirituality in America,Spirituality,In stock,1,2026-01-23,2026,1,1,January,Friday,2026-01
+438,B0140,20260926,33.95,3,19.61,101.85,58.83,43.02,42.24,GBP,"Fruits Basket, Vol. 9 (Fruits Basket #9)",Sequential Art,In stock,4,2026-09-26,2026,9,3,September,Saturday,2026-09
+439,B0114,20250225,43.68,10,33.03,436.8,330.3,106.5,24.38,GBP,Dress Your Family in Corduroy and Denim,Humor,In stock,3,2025-02-25,2025,2,1,February,Tuesday,2025-02
+440,B0111,20250929,33.23,11,19.04,365.53,209.44,156.09,42.7,GBP,Don't Forget Steven,Young Adult,In stock,1,2025-09-29,2025,9,3,September,Monday,2025-09
+441,B0084,20261027,35.92,14,21.94,502.88,307.16,195.72,38.92,GBP,Chernobyl 01:23:40: The Incredible True Story of the World's Worst Nuclear Disaster,Nonfiction,In stock,2,2026-10-27,2026,10,4,October,Tuesday,2026-10
+442,B0048,20250725,48.63,9,36.21,437.67,325.89,111.78,25.54,GBP,Art and Fear: Observations on the Perils (and Rewards) of Artmaking,Art,In stock,4,2025-07-25,2025,7,3,July,Friday,2025-07
+443,B0028,20250401,56.63,19,33.48,1075.97,636.12,439.85,40.88,GBP,A Shard of Ice (The Black Symphony Saga #1),Fantasy,In stock,3,2025-04-01,2025,4,2,April,Tuesday,2025-04
+444,B0017,20251130,50.49,10,32.57,504.9,325.7,179.2,35.49,GBP,A Hero's Curse (The Unseen Chronicles #1),Add a comment,In stock,3,2025-11-30,2025,11,4,November,Sunday,2025-11
+445,B0009,20251214,35.79,3,23.39,107.37,70.17,37.2,34.65,GBP,23 Degrees South: A Tropical Tale of Changing Whether...,Add a comment,In stock,2,2025-12-14,2025,12,4,December,Sunday,2025-12
+446,B0499,20260329,34.06,3,20.65,102.18,61.95,40.23,39.37,GBP,"Zero to One: Notes on Startups, or How to Build the Future",Nonfiction,In stock,3,2026-03-29,2026,3,1,March,Sunday,2026-03
+447,B0484,20250803,17.76,20,12.67,355.2,253.4,101.8,28.66,GBP,Why Not Me?,Nonfiction,In stock,1,2025-08-03,2025,8,3,August,Sunday,2025-08
+448,B0481,20261015,39.36,3,29.35,118.08,88.05,30.03,25.43,GBP,When Breath Becomes Air,Nonfiction,In stock,2,2026-10-15,2026,10,4,October,Thursday,2026-10
+449,B0473,20251222,36.94,19,27.75,701.86,527.25,174.61,24.88,GBP,Vagabonding: An Uncommon Guide to the Art of Long-Term World Travel,Travel,In stock,2,2025-12-22,2025,12,4,December,Monday,2025-12
+450,B0435,20250715,43.62,6,27.4,261.72,164.4,97.32,37.18,GBP,The Unlikely Pilgrimage of Harold Fry (Harold Fry #1),Default,In stock,5,2025-07-15,2025,7,3,July,Tuesday,2025-07
+451,B0409,20261018,43.02,2,28.91,86.04,57.82,28.22,32.8,GBP,The New Drawing on the Right Side of the Brain,Art,In stock,3,2026-10-18,2026,10,4,October,Sunday,2026-10
+452,B0397,20260924,28.45,7,17.27,199.15,120.89,78.26,39.3,GBP,"The Midnight Assassin: Panic, Scandal, and the Hunt for America's First Serial Killer",Nonfiction,In stock,4,2026-09-24,2026,9,3,September,Thursday,2026-09
+453,B0395,20251207,41.39,13,25.09,538.07,326.17,211.9,39.38,GBP,The Martian (The Martian #1),Default,In stock,2,2025-12-07,2025,12,4,December,Sunday,2025-12
+454,B0379,20250117,51.15,9,30.03,460.35,270.27,190.08,41.29,GBP,The High Mountains of Portugal,Fiction,In stock,1,2025-01-17,2025,1,1,January,Friday,2025-01
+455,B0374,20260212,35.88,16,27.49,574.08,439.84,134.24,23.38,GBP,The Grownup,Short Stories,In stock,1,2026-02-12,2026,2,1,February,Thursday,2026-02
+456,B0359,20260115,36.91,13,27.84,479.83,361.92,117.91,24.57,GBP,The E-Myth Revisited: Why Most Small Businesses Don't Work and What to Do About It,Business,In stock,1,2026-01-15,2026,1,1,January,Thursday,2026-01
+457,B0317,20250412,28.93,9,21.08,260.37,189.72,70.65,27.13,GBP,South of Sunshine,Young Adult,In stock,1,2025-04-12,2025,4,2,April,Saturday,2025-04
+458,B0306,20260310,38.89,13,26.02,505.57,338.26,167.31,33.09,GBP,Smarter Faster Better: The Secrets of Being Productive in Life and Business,Nonfiction,In stock,5,2026-03-10,2026,3,1,March,Tuesday,2026-03
+459,B0303,20260729,58.33,20,38.66,1166.6,773.2,393.4,33.72,GBP,Silence in the Dark (Logan Point #4),Suspense,In stock,3,2026-07-29,2026,7,3,July,Wednesday,2026-07
+460,B0297,20250314,39.67,9,26.65,357.03,239.85,117.18,32.82,GBP,Shadows of the Past (Logan Point #1),Christian Fiction,In stock,5,2025-03-14,2025,3,1,March,Friday,2025-03
+461,B0282,20260510,14.1,4,9.5,56.4,38.0,18.4,32.62,GBP,Roller Girl,Sequential Art,In stock,5,2026-05-10,2026,5,2,May,Sunday,2026-05
+462,B0280,20250406,21.82,9,14.18,196.38,127.62,68.76,35.01,GBP,Rising Strong,Nonfiction,In stock,3,2025-04-06,2025,4,2,April,Sunday,2025-04
+463,B0268,20260527,54.21,17,31.46,921.57,534.82,386.75,41.97,GBP,Proofs of God: Classical Arguments from Tertullian to Barth,Philosophy,In stock,1,2026-05-27,2026,5,2,May,Wednesday,2026-05
+464,B0259,20251014,31.19,5,18.06,155.95,90.3,65.65,42.1,GBP,Please Kill Me: The Uncensored Oral History of Punk,Music,In stock,4,2025-10-14,2025,10,4,October,Tuesday,2025-10
+465,B0252,20250105,53.64,19,41.25,1019.16,783.75,235.41,23.1,GBP,Out of Print: City Lights Spotlight No. 14,Poetry,In stock,5,2025-01-05,2025,1,1,January,Sunday,2025-01
+466,B0231,20261022,36.39,12,24.05,436.68,288.6,148.08,33.91,GBP,My Life Next Door (My Life Next Door ),Young Adult,In stock,5,2026-10-22,2026,10,4,October,Thursday,2026-10
+467,B0218,20250424,58.54,13,45.03,761.02,585.39,175.63,23.08,GBP,Miller's Valley,Fiction,In stock,2,2025-04-24,2025,4,2,April,Thursday,2025-04
+468,B0214,20260212,29.48,7,17.32,206.36,121.24,85.12,41.25,GBP,Man's Search for Meaning,Nonfiction,In stock,3,2026-02-12,2026,2,1,February,Thursday,2026-02
+469,B0203,20250504,25.06,19,16.98,476.14,322.62,153.52,32.24,GBP,"Love That Boy: What Two Presidents, Eight Road Trips, and My Son Taught Me About a Parent's Expectations",Nonfiction,In stock,2,2025-05-04,2025,5,2,May,Sunday,2025-05
+470,B0198,20260930,12.55,1,7.5,12.55,7.5,5.05,40.24,GBP,Living Forward: A Proven Plan to Stop Drifting and Get the Life You Want,Nonfiction,In stock,3,2026-09-30,2026,9,3,September,Wednesday,2026-09
+471,B0191,20260520,29.04,6,17.66,174.24,105.96,68.28,39.19,GBP,Les Fleurs du Mal,Poetry,In stock,5,2026-05-20,2026,5,2,May,Wednesday,2026-05
+472,B0190,20260704,40.72,9,22.68,366.48,204.12,162.36,44.3,GBP,Left Behind (Left Behind #1),Default,In stock,2,2026-07-04,2026,7,3,July,Saturday,2026-07
+473,B0185,20251023,45.05,10,26.01,450.5,260.1,190.4,42.26,GBP,Kill 'Em and Leave: Searching for James Brown and the American Soul,Music,In stock,5,2025-10-23,2025,10,4,October,Thursday,2025-10
+474,B0184,20251116,47.13,10,35.86,471.3,358.6,112.7,23.91,GBP,Kierkegaard: A Christian Missionary to Christians,Philosophy,In stock,1,2025-11-16,2025,11,4,November,Sunday,2025-11
+475,B0180,20260310,20.22,3,12.62,60.66,37.86,22.8,37.59,GBP,John Vassos: Industrial Design for Modern Life,Default,In stock,4,2026-03-10,2026,3,1,March,Tuesday,2026-03
+476,B0170,20260620,56.48,5,38.96,282.4,194.8,87.6,31.02,GBP,I'll Give You the Sun,Default,In stock,1,2026-06-20,2026,6,2,June,Saturday,2026-06
+477,B0169,20260802,44.21,2,29.04,88.42,58.08,30.34,34.31,GBP,I Will Find You,Nonfiction,In stock,1,2026-08-02,2026,8,3,August,Sunday,2026-08
+478,B0163,20250113,21.96,12,14.1,263.52,169.2,94.32,35.79,GBP,Hystopia: A Novel,Fiction,In stock,4,2025-01-13,2025,1,1,January,Monday,2025-01
+479,B0160,20260330,40.45,8,27.2,323.6,217.6,106.0,32.76,GBP,Howl and Other Poems,Poetry,In stock,2,2026-03-30,2026,3,1,March,Monday,2026-03
+480,B0154,20250316,10.29,12,6.1,123.48,73.2,50.28,40.72,GBP,History of Beauty,Art,In stock,4,2025-03-16,2025,3,1,March,Sunday,2025-03
+481,B0151,20250716,52.86,12,41.09,634.32,493.08,141.24,22.27,GBP,Heaven is for Real: A Little Boy's Astounding Story of His Trip to Heaven and Back,Default,In stock,2,2025-07-16,2025,7,3,July,Wednesday,2025-07
+482,B0143,20260721,55.65,15,41.08,834.75,616.2,218.55,26.18,GBP,Future Shock (Future Shock #1),Young Adult,In stock,5,2026-07-21,2026,7,3,July,Tuesday,2026-07
+483,B0122,20250621,43.64,11,31.45,480.04,345.95,134.09,27.93,GBP,Ender's Game (The Ender Quintet #1),Default,In stock,1,2025-06-21,2025,6,2,June,Saturday,2025-06
+484,B0106,20260629,28.41,13,18.69,369.33,242.97,126.36,34.21,GBP,Diary of a Citizen Scientist: Chasing Tiger Beetles and Other New Ways of Engaging the World,Science,In stock,1,2026-06-29,2026,6,2,June,Monday,2026-06
+485,B0103,20251113,37.51,12,21.95,450.12,263.4,186.72,41.48,GBP,Death by Leisure: A Cautionary Tale,Default,In stock,4,2025-11-13,2025,11,4,November,Thursday,2025-11
+486,B0072,20250608,11.45,14,8.72,160.3,122.08,38.22,23.84,GBP,Brilliant Beacons: A History of the American Lighthouse,History,In stock,3,2025-06-08,2025,6,2,June,Sunday,2025-06
+487,B0071,20250817,19.22,13,12.08,249.86,157.04,92.82,37.15,GBP,Brazen: The Courage to Find the You That's Been Hiding,Nonfiction,In stock,2,2025-08-17,2025,8,3,August,Sunday,2025-08
+488,B0062,20251229,56.91,7,31.96,398.37,223.72,174.65,43.84,GBP,Between the World and Me,Nonfiction,In stock,4,2025-12-29,2025,12,4,December,Monday,2025-12
+489,B0061,20260607,55.06,5,34.62,275.3,173.1,102.2,37.12,GBP,Being Mortal: Medicine and What Matters in the End,Nonfiction,In stock,4,2026-06-07,2026,6,2,June,Sunday,2026-06
+490,B0023,20260218,13.2,16,9.67,211.2,154.72,56.48,26.74,GBP,"A Murder Over a Girl: Justice, Gender, Junior High",Nonfiction,In stock,3,2026-02-18,2026,2,1,February,Wednesday,2026-02
+491,B0010,20260930,53.63,7,37.18,375.41,260.26,115.15,30.67,GBP,32 Yolks,Food and Drink,In stock,2,2026-09-30,2026,9,3,September,Wednesday,2026-09
+492,B0001,20260816,44.48,11,32.15,489.28,353.65,135.63,27.72,GBP,"""Most Blessed of the Patriarchs"": Thomas Jefferson and the Empire of the Imagination",History,In stock,5,2026-08-16,2026,8,3,August,Sunday,2026-08
+493,B0495,20260530,12.08,4,8.85,48.32,35.4,12.92,26.74,GBP,You Are a Badass: How to Stop Doubting Your Greatness and Start Living an Awesome Life,Self Help,In stock,3,2026-05-30,2026,5,2,May,Saturday,2026-05
+494,B0487,20260216,22.14,9,13.26,199.26,119.34,79.92,40.11,GBP,Wildlife of New York: A Five-Borough Coloring Book,Default,In stock,2,2026-02-16,2026,2,1,February,Monday,2026-02
+495,B0479,20250717,25.37,11,19.34,279.07,212.74,66.33,23.77,GBP,What Happened on Beale Street (Secrets of the South Mysteries #2),Mystery,In stock,5,2025-07-17,2025,7,3,July,Thursday,2025-07
+496,B0468,20251009,46.33,13,30.15,602.29,391.95,210.34,34.92,GBP,Unreasonable Hope: Finding Faith in the God Who Brings Purpose to Your Pain,Spirituality,In stock,2,2025-10-09,2025,10,4,October,Thursday,2025-10
+497,B0464,20250323,37.33,11,26.02,410.63,286.22,124.41,30.3,GBP,Under the Tuscan Sun,Travel,In stock,3,2025-03-23,2025,3,1,March,Sunday,2025-03
+498,B0456,20250913,25.55,8,14.07,204.4,112.56,91.84,44.93,GBP,Toddlers Are A**holes: It's Not Your Fault,Humor,In stock,1,2025-09-13,2025,9,3,September,Saturday,2025-09
+499,B0444,20260925,34.72,20,27.03,694.4,540.6,153.8,22.15,GBP,The Year of Living Biblically: One Man's Humble Quest to Follow the Bible as Literally as Possible,Default,In stock,1,2026-09-25,2026,9,3,September,Friday,2026-09
+500,B0439,20251018,35.96,11,22.1,395.56,243.1,152.46,38.54,GBP,The Whale,Childrens,In stock,4,2025-10-18,2025,10,4,October,Saturday,2025-10
