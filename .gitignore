@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Airflow working directories (created at runtime inside the container)
+data/
+
+# etl_output/ is committed on purpose: it is the evidence of a successful run
+# of ingestion_pipeline.py on books_data_with_sales.csv.
