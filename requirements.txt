@@ -1,0 +1,14 @@
+# Pandas ETL (ingestion_pipeline.py)
+pandas>=2.0,<3.0
+openpyxl>=3.1
+
+# Airflow DAG (books_etl_pipeline.py)
+apache-airflow>=3.0
+numpy
+
+# Scraper task (scraping/books_scraper.py - module still missing)
+requests
+beautifulsoup4
+
+# Warehouse load (loading/load_*.py - modules still missing)
+pymssql
